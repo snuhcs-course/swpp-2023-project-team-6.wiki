@@ -169,7 +169,7 @@
 </details>
 
 <details>
- <summary><code>GET</code> <code><b>/user/profile</b></code> <code>(gets user's profile)</code> :lock:</summary>
+ <summary><code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:</summary>
 
 #### Request
 
