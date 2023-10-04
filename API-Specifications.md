@@ -7,7 +7,7 @@
 ### User
 
 <details>
- <summary><code>POST</code> <code><b>/user/signup</b></code> <code>(creates new user by signing up)</code></summary>
+ <summary><code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code></summary>
 
 #### Request
 
@@ -35,12 +35,12 @@
 > | `201`     | None                           | N/A                                                                   |
 > | `400`     | `wrong input`                  | (one or more input fields are missing or given with the wrong type)   |
 > | `400`     | `password unavailable`         | (the length of the password doesn't meet the requirements)            |
-> | `409`     | `email address unavailable`    | (email address is already taken)                                      |
+> | `400`     | `email address unavailable`    | (email address is already taken)                                      |
 
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/login</b></code> <code>(creates new authorization tokens)</code></summary>
+ <summary><code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code></summary>
 
 #### Request
 
@@ -63,8 +63,8 @@
 ##### Body
 > ```json
 > {
->   "accessToken": "string",
->   "refreshToken": "string"
+>   "access": "string",
+>   "refresh": "string"
 > }
 > ```
 
@@ -79,7 +79,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/refresh</b></code> <code>(refreshes user's authorization tokens)</code></summary>
+ <summary><code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code></summary>
 
 #### Request
 
@@ -92,8 +92,7 @@
 ##### Body
 > ```json
 > {
->   "accessToken": "string",
->   "refreshToken": "string"
+>   "refresh": "string"
 > }
 > ```
 
@@ -102,8 +101,7 @@
 ##### Body
 > ```json
 > {
->   "accessToken": "string",
->   "refreshToken": "string"
+>   "access": "string"
 > }
 > ```
 
@@ -118,7 +116,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/logout</b></code> <code>(deletes user's authorization tokens)</code> :lock:</summary>
+ <summary><code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:</summary>
 
 #### Request
 
@@ -126,7 +124,7 @@
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
-> | Authorization | Bearer {accessToken} | user's access token (must be sent with the prefix 'Bearer')           |
+> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
 #### Response
 
@@ -135,13 +133,13 @@
 > | Code      | Message                        | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `no access token`              | (no access token was sent in the header)                              |
-> | `401`     | `access token expired`         | (access token expired; user has to refresh to retrieve a new token)   |
+> | `403`     | `no access token`              | (no access token was sent in the header)                              |
+> | `403`     | `access token expired`         | (access token expired; user has to refresh to retrieve a new token)   |
 
 </details>
 
 <details>
- <summary><code>GET</code> <code><b>/user/checkemail</b></code> <code>(checks for email address duplicates)</code></summary>
+ <summary><code>GET</code> <code><b>/user/checkemail/</b></code> <code>(checks for email address duplicates)</code></summary>
 
 #### Request
 
@@ -166,7 +164,7 @@
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
 > | `400`     | `wrong input`                  | (one or more input fields are missing or given with the wrong type)   |
-> | `409`     | `email address unavailable`    | (email address is already taken)                                      |
+> | `400`     | `email address unavailable`    | (email address is already taken)                                      |
 
 </details>
 
@@ -179,7 +177,7 @@
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
-> | Authorization | Bearer {accessToken} | user's access token (must be sent with the prefix 'Bearer')           |
+> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
 #### Response
 
@@ -206,7 +204,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/changepw</b></code> <code>(changes password)</code> :lock:</summary>
+ <summary><code>POST</code> <code><b>/user/changepw/ (To be modified) # ### </b></code> <code>(changes password)</code> :lock:</summary>
 
 #### Request
 
@@ -214,7 +212,7 @@
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
-> | Authorization | Bearer {accessToken} | user's access token (must be sent with the prefix 'Bearer')           |
+> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
 ##### Body
 
