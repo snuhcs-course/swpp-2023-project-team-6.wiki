@@ -139,7 +139,7 @@
 </details>
 
 <details>
- <summary><code>GET</code> <code><b>/user/checkemail/</b></code> <code>(checks for email address duplicates)</code></summary>
+ <summary><code>POST</code> <code><b>/user/checkemail/</b></code> <code>(checks for email address duplicates)</code></summary>
 
 #### Request
 
