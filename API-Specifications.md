@@ -33,9 +33,9 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `201`     | None                           | Successfully created                                                                   |
-> | `400`     | `email`                        | missing input value, invalid email format, length error(✅len<=50), already taken   |
-> | `400`     | `password`                     | missing input value, length error(✅len>=8)                           |
-> | `400`     | `nickname`                     | missing input value, length error(✅len<=15)                                      |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
+> | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)                           |
+> | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15)                                      |
 
 </details>
 
@@ -73,8 +73,8 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `email`                        | missing input value, invalid email format, no such user w/ the email  |
-> | `400`     | `password`                     | missing input value, wrong password                                   |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format, no such user w/ the email  |
+> | `400`     | `password`                     | missing input value, blank input, wrong password                                   |
 
 </details>
 
@@ -110,7 +110,7 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `refresh`                      | missing input value                                                   |
+> | `400`     | `refresh`                      | missing input value, blank input                                      |
 > | `401`     | `detail` and `code`            | refresh token expired; user has to attempt a new login                |
 
 </details>
@@ -140,6 +140,7 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
+> | `400`     | `refresh`                      | missing input value, blank input                                      |
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
@@ -207,7 +208,7 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
-> | `400`     | `nickname`                     | missing input value, empty value, length error(✅len<=15), same as the original nickname|
+> | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15), same as the original nickname|
 
 </details>
 
@@ -236,7 +237,7 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
-> | `400`     | `password`                     | missing input value, empty value, length error(✅len>=8)              |
+> | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)              |
 
 </details>
 
