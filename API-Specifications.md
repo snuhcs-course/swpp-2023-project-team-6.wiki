@@ -126,33 +126,10 @@
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
-#### Response
-
-##### Status Code
-
-> | Code      | key of Message                 | Description                                                           |
-> |-----------|--------------------------------|-----------------------------------------------------------------------|
-> | `200`     | None                           | OK                                                                    |
-> | `403`     | `detail`                       | no access token was sent in the header                                |
-> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
-
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/checkemail/</b></code> <code>(checks for email address duplicates)</code></summary>
-
-#### Request
-
-##### Header
-
-> | Key       | Value     | Description                                                           |
-> |-----------|-----------|-----------------------------------------------------------------------|
-> | None      | None      | N/A                                                                   |
-
 ##### Body
 > ```json
 > {
->   "email": "string"
+>   "refresh": "string"
 > }
 > ```
 
@@ -163,7 +140,8 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `email`                        | missing input value, invalid email format, length error(✅len<=50), already taken   |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
 </details>
 
@@ -188,7 +166,6 @@
 >     "id": int,
 >     "email": "string",
 >     "nickname": "string",
->     "email_verified": bool,
 >     "updated_at": timestamp
 >     ... // more fields to be added later
 >   }
