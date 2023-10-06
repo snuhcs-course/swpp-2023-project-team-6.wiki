@@ -183,7 +183,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/changepw/ (To be modified) </b></code> <code>(changes password)</code> :lock:</summary>
+ <summary><code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:</summary>
 
 #### Request
 
@@ -191,10 +191,38 @@
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
-> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
 ##### Body
+> ```json
+> {
+>   "nickname": "string"
+> }
+> ```
 
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | Successfully changed                                                  |
+> | `400`     | `nickname`                     | missing input value, empty value, length error(✅len<=15), same as the original nickname|
+
+</details>
+
+<details>
+ <summary><code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
 > ```json
 > {
 >   "password": "string"
@@ -205,13 +233,10 @@
 
 ##### Status Code
 
-> | Code      | Message                        | Description                                                           |
+> | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
-> | `200`     | None                           | OK                                                                    |
-> | `400`     | `wrong input`                  | (one or more input fields are missing or given with the wrong type)   |
-> | `400`     | `password unavailable`         | (the length of the password doesn't meet the requirements)            |
-> | `400`     | `no access token`              | (no access token was sent in the header)                              |
-> | `401`     | `access token expired`         | (access token expired; user has to refresh to retrieve a new token)   |
+> | `200`     | None                           | Successfully changed                                                  |
+> | `400`     | `password`                     | missing input value, empty value, length error(✅len>=8)              |
 
 </details>
 
