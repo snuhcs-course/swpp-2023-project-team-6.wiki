@@ -40,6 +40,67 @@
 </details>
 
 <details>
+ <summary><code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
+> ```json
+> {
+>   "email": "string"
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully sent)                                               |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
+
+</details>
+
+<details>
+ <summary><code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
+> ```json
+> {
+>   "email": "string", // should be automatically set by frontend! not by a user!
+>   "code": "string"
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully checked)                                            |
+> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50), already taken|
+> | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
+> | `400`     | `fail`                 | wrong code |
+
+</details>
+
+<details>
  <summary><code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code></summary>
 
 #### Request
