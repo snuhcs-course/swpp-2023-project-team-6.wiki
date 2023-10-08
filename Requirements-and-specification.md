@@ -15,14 +15,14 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 | | |
 |---|---|
-| Goal | Patron wishes to communicate with other people using symbols |
+| Goal | Patron wishes to communicate with other people using symbols. |
 | Primary Actor | Patron |
 | Scope | The service to choose symbols |
 | Level | User |
-| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
-| Success End | Patron expresses his/her thoughts properly |
-| Failure End | Patron cannot express his/her thoughts properly |
-| Trigger | Patron logs into app(guest mode is okay too) |
+| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode. |
+| Success End | Patron expresses his/her thoughts properly. |
+| Failure End | Patron cannot express his/her thoughts properly. |
+| Trigger | Patron logs into app(guest mode is okay too). |
 | Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.<br />Patron accesses the main screen.<br />Patron selects symbol list page.<br />Patron selects a sequence of symbols and show it to others. |
 | Extensions(Error Scenarios) | Password is incorrect.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.|
 | Variations(Alternative Scenarios) | |
@@ -31,14 +31,14 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 | | |
 |---|---|
-| Goal | Patron wishes to communicate with other people using the service that reads aloud the written text |
+| Goal | Patron wishes to communicate with other people using the service that reads aloud the written text. |
 | Primary Actor | Patron |
 | Scope | TTS service |
 | Level | User |
-| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
-| Success End | TTS reads aloud the user-written-text properly |
-| Failure End | TTS cannot read the user-written-text properly |
-| Trigger | Patron logs into app(guest mode is okay too) |
+| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode. |
+| Success End | TTS reads aloud the user-written-text properly. |
+| Failure End | TTS cannot read the user-written-text properly. |
+| Trigger | Patron logs into app(guest mode is okay too). |
 | Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.<br />Patron accesses the main screen.<br />Patron selects TTS page.<br />Patron writes down some text and presses the TTS speak button.<br />TTS reads aloud the text successfully. |
 | Extensions(Error Scenarios) | Password is incorrect.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.|
 | Variations(Alternative Scenarios) | |
@@ -47,15 +47,15 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 | | |
 |---|---|
-| Goal | Patron wishes to change his/her profile |
+| Goal | Patron wishes to change his/her profile. |
 | Primary Actor | Patron |
 | Scope | Setting Page |
 | Level | User |
-| Precondition | Patron is at the setting page |
-| Success End | The personal information of the patron is updated to the server |
-| Failure End | Patron fails to update the personal information |
-| Trigger | Patron goes to 계정-비밀번호 변경하기 page, and enters the email address and verification number |
-| Main Success Scenario | Patron enters the email address and new password.<br />System verifies and allows him/her to modify personal information.<br />Patron changes personal information.<br />The modified information is updated to the server. |
+| Precondition | Patron is at the setting page. |
+| Success End | The personal information of the patron is updated to the server. |
+| Failure End | Patron fails to update the personal information. |
+| Trigger | Patron goes to 계정-비밀번호 변경하기 page, and enters the email address and verification number. |
+| Main Success Scenario | Patron enters the email address and password.<br />System verifies and allows him/her to modify personal information.<br />Patron changes personal information.<br />The modified information is updated to the server. |
 | Extensions(Error Scenarios) | Previous password is wrong.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.<br />The format of new password is invalid.->Patron is warned and tries again.|
 | Variations(Alternative Scenarios) | |
 
@@ -63,15 +63,15 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 | | |
 |---|---|
-| Goal | Patron wishes to backup the personal setting to the server |
+| Goal | Patron wishes to backup the personal setting to the server. |
 | Primary Actor | Patron |
 | Scope | Setting Page |
 | Level | User |
-| Precondition | Patron is at the setting page |
-| Success End | The personal information of the patron is updated to the server |
-| Failure End | Patron fails to update the personal information |
-| Trigger | Patron goes to 서버에 백업하기 page |
-| Main Success Scenario | |
+| Precondition | Patron is at the setting page. |
+| Success End | The personal information of the patron is updated to the server. |
+| Failure End | Patron fails to update the personal information. |
+| Trigger | Patron goes to 서버에 백업하기 page. |
+| Main Success Scenario | Patron successfully performs backup to the server by clicking the 지금 백업하기 button. |
 | Extensions(Error Scenarios) | |
 | Variations(Alternative Scenarios) | |
 
