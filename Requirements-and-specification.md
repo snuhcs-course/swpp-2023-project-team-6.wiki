@@ -18,7 +18,8 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Level | User |
 | Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
 | Success End | Patron expresses his/her thoughts properly |
-| Failure End | Patron cannot express his/her thoughts properly || Trigger | Patron logs into app(guest mode is okay too) |
+| Failure End | Patron cannot express his/her thoughts properly |
+| Trigger | Patron logs into app(guest mode is okay too) |
 | Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.|
 | Extensions(Error Scenarios) | |
 | Variations(Alternative Scenarios) | |
