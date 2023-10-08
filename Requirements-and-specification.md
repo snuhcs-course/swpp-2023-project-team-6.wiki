@@ -7,7 +7,7 @@ There are some people in our society who have impairments in production of speak
 - People who can write what they think properly but have trouble with speaking
 ## Competitive Landscape
 There exists mobile apps that feature AAC, but apps that support Korean are rare. Also, though some apps provide word prediction, they basically rely on fixed weights.
-Our service SpeechBuddy supports Korean, and features personalization through adding new sybmols and performing dynamic weight updates that are used in the recommendation algorithm.
+Our service SpeechBuddy supports Korean, and features personalization through adding new symbols and performing dynamic weight updates that are used in the recommendation algorithm.
 ## Functional Requirements
 
 ### User Cases
