@@ -3,8 +3,8 @@ There are some people in our society who have impairments in production of speak
 ## Document Revision History
 
 ## Customer
--People who have difficulty in processing linguistic thoughts
--People who can write what they think properly but have trouble with speaking
+- People who have difficulty in processing linguistic thoughts
+- People who can write what they think properly but have trouble with speaking
 ## Competitive Landscape
 
 ## Functional Requirements
