@@ -60,37 +60,37 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Variations(Alternative Scenarios) | |
 
 ### User Stories / User Acceptance Criteria
-- As a registered user, I can authenticate my profile and change personal settings including nickname, email, and password. I can also backup my personal settings to the server as a registered user.
+- As a registered user, I can authenticate my profile and change personal settings including nickname, email, and password. I can also backup my personal settings to the server as a registered user.<br />
 Scenario : 
 Given a situation where the user has finished registration / is already a registered user,
 when the user logs in by typing in his/her email address and password,
 then the user must be able to navigate to the settings screen, where he/she can change personal settings or choose to backup to the server.
-- As a person with speech impairment, I want to write down my thoughts and want them to be read aloud, so that I can convey my ideas to others, using sound.
+- As a person with speech impairment, I want to write down my thoughts and want them to be read aloud, so that I can convey my ideas to others, using sound.<br />
 Scenario : Those with speech impairment should be able to express themselves out loud
 Given that a person who has difficulty in uttering needs to speak aloud “help me”,
 when he/she writes “help me” in our app using TTS feature
 then the app reads aloud the phrase on behalf of him/her.
--As a user who cannot quickly think what I should say next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.
+-As a user who cannot quickly think what I should say next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.<br />
 Scenario : 
 Given a situation where the user is registered and has some symbol selecting history, 
 when he goes to the symbol selection sector,
 then he is able to see symbols sorted by the recommendation algorithm.
-- As a user who wants to express creative thoughts, I can add new symbols to the list by uploading my own photos that I took and have them converted into symbols. 
+- As a user who wants to express creative thoughts, I can add new symbols to the list by uploading my own photos that I took and have them converted into symbols.<br />
 Scenario : 
 Given a context where the user tries to find a symbol in the list to express his/her thoughts, but can’t find one,
 when the user navigates to the ‘add symbol’ screen, uploads his/her own photo from the gallery, converts it to a form of symbol, and chooses to add it the symbol list,
 then that new symbol should be displayed in the list of symbols in the ‘symbol selection’ screen.
-- As a user who uses different devices, I want to be able to sync my data and personalized settings across all login devices, so that I do not have to waste time manually updating my profiles.
+- As a user who uses different devices, I want to be able to sync my data and personalized settings across all login devices, so that I do not have to waste time manually updating my profiles.<br />
 Scenario : 
 Given a situation where the user is logged in to several different devices
 When the app is running, the app will send the user data to the server automatically according to the time interval.
 then the server will store the user data. The user can access it through different devices and receive the uploaded data.
-- As a user having difficulty trying to create my own account, I can proceed to use the application in guest mode. Even as a guest, I am still able to use its key features including symbol selection/text-to-speech communication among others.
+- As a user having difficulty trying to create my own account, I can proceed to use the application in guest mode. Even as a guest, I am still able to use its key features including symbol selection/text-to-speech communication among others.<br />
 Scenario : 
 Given a user who has difficulties in understanding the registration procedure, or finds it hard to proceed,
 when the user instead chooses to use the app in guest mode (by simply touching the ‘guest mode’ button),
 then the user will be able to navigate to the ‘symbol selection’ or the ‘TTS’ screen, being able to use their key features without further hindrance.
-- As an unregistered user, I can sign-in while maintaining my user-data so that I do not have to endure inconvenience start setting from beginning
+- As an unregistered user, I can sign-in while maintaining my user-data so that I do not have to endure inconvenience start setting from beginning.<br />
 Scenario : 
 Given a user that used application without signing in now wants to be registered user 
 when user signs in, app will send user data to server after some amount of time or can be sent manually.
