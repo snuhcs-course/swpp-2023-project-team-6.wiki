@@ -12,8 +12,17 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 ### Use Cases
 |---|---|
-|__Bold Key__| Value1 |
-| Normal Key | Value2 |
+| Goal | Patron wishes to communicate with other people using symbols or the service that reads aloud the written text |
+| Primary Actor | Patron |
+| Scope | TTS service and the service to choose symbols |
+| Level | User |
+| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
+| Success End | Patron expresses his/her thoughts properly |
+| Failure End | Patron cannot express his/her thoughts properly |
+| Trigger | Patron logs into app(guest mode is okay too) |
+| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.|
+| Extensions(Error Scenarios) | |
+| Variations(Alternative Scenarios) | |
 ### User Stories
 
 ## Non-functional Requirements
