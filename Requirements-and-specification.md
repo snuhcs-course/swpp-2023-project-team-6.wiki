@@ -116,4 +116,4 @@ when user signs in, app will send user data to server after some amount of time 
 - Security: When user is changed, changed user cannot access previous user's data.
 - Accessibility: All buttons should be big and easy to find. All text should be not too small.
 ## User Interface Requirements
-
+![와이어프레임](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/a34b0d34-6077-4c20-a634-af5518034c02)
