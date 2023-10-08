@@ -12,6 +12,7 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 
 ### Use Cases
 - Communicate using symbols
+
 | | |
 |---|---|
 | Goal | Patron wishes to communicate with other people using symbols |
@@ -32,6 +33,7 @@ Email address is invalid.|
 | Variations(Alternative Scenarios) | |
 
 - Communicate using TTS
+
 | | |
 |---|---|
 | Goal | Patron wishes to communicate with other people using the service that reads aloud the written text |
