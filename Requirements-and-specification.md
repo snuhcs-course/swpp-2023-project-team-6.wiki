@@ -39,14 +39,8 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Success End | TTS reads aloud the user-written-text properly |
 | Failure End | TTS cannot read the user-written-text properly |
 | Trigger | Patron logs into app(guest mode is okay too) |
-| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />
-System verifies and creates the account.<br />
-Patron accesses the main screen.<br />
-Patron selects TTS page.<br />
-Patron writes down some text and presses the TTS speak button.<br />
-TTS reads aloud the text successfully. |
-| Extensions(Error Scenarios) | Password is incorrect.<br />
-Email address is invalid.|
+| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.<br />Patron accesses the main screen.<br />Patron selects TTS page.<br />Patron writes down some text and presses the TTS speak button.<br />TTS reads aloud the text successfully. |
+| Extensions(Error Scenarios) | Password is incorrect.<br />Email address is invalid.|
 | Variations(Alternative Scenarios) | |
 
 ### User Stories
