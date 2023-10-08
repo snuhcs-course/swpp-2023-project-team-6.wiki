@@ -11,10 +11,10 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 ## Functional Requirements
 
 ### Use Cases
-- | a | a |
-  | a | a |
-  | a | a |
-  | a | a |
+|   |   |
+|---|---|
+|__Bold Key__| Value1 |
+| Normal Key | Value2 |
 ### User Stories
 
 ## Non-functional Requirements
