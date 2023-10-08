@@ -112,7 +112,8 @@ Scenario :
 Given a user that used application without signing in now wants to be registered user 
 when user signs in, app will send user data to server after some amount of time or can be sent manually.
 ## Non-functional Requirements
-- Readability : Symbols and their corresponding texts can be recognized easily
-- Security: when user is changed, changed user cannot access previous users data
+- Readability : Symbols and their corresponding texts should be recognized easily.
+- Security: When user is changed, changed user cannot access previous user's data.
+- Accessibility: All buttons should be big and easy to find. All text should be not too small.
 ## User Interface Requirements
 
