@@ -23,6 +23,11 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.|
 | Extensions(Error Scenarios) | |
 | Variations(Alternative Scenarios) | |
+
+|   |   |
+|---|---|
+|__Bold Key__| Value1 |
+| Normal Key | Value2 |
 ### User Stories
 
 ## Non-functional Requirements
