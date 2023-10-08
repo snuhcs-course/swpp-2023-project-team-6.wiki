@@ -11,7 +11,7 @@
 ![스키마 5차 수정(email_verification table 추가)_2](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/5db0fe72-0456-4612-a2af-d116090f9324)
 
 ### Implementation Details
-## API Specifications for SpeechBuddy
+### API Specifications for SpeechBuddy
 
 - Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6
 
