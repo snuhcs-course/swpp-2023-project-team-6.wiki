@@ -24,10 +24,6 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Extensions(Error Scenarios) | |
 | Variations(Alternative Scenarios) | |
 
-|   |   |
-|---|---|
-|__Bold Key__| Value1 |
-| Normal Key | Value2 |
 ### User Stories
 
 ## Non-functional Requirements
