@@ -43,6 +43,22 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Extensions(Error Scenarios) | Password is incorrect.<br />Email address is invalid.|
 | Variations(Alternative Scenarios) | |
 
+- Change profile
+
+| | |
+|---|---|
+| Goal | Patron wishes to change his/her profile |
+| Primary Actor | Patron |
+| Scope | Setting Page |
+| Level | User |
+| Precondition | Patron is at the setting page |
+| Success End | The personal information of the patron is updated to the server |
+| Failure End | The patron fails to update the personal information |
+| Trigger | Patron enters the email address and verification number |
+| Main Success Scenario | Patron enters the email address and verification number.<br />System verifies and allows him/her to modify personal information.<br />Patron changes personal information.<br />The modified information is updated to the server. |
+| Extensions(Error Scenarios) | Verification number is wrong.<br />Email address is invalid.|
+| Variations(Alternative Scenarios) | |
+
 ### User Stories
 
 ## Non-functional Requirements
