@@ -15,14 +15,9 @@
 ### Implementation Details
 #### API Specifications for SpeechBuddy
 
-- Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6
-
-***
-
 #### User
 
-<details>
- <summary><code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code></summary>
+<code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code>
 
 ##### Request
 
@@ -52,10 +47,7 @@
 > | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)                           |
 > | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15)                                      |
 
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code></summary>
+<code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code>
 
 ##### Request
 
@@ -81,10 +73,7 @@
 > | `200`     | None                           | N/A (successfully sent)                                               |
 > | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
 
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code></summary>
+<code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code>
 
 ##### Request
 
@@ -113,10 +102,7 @@
 > | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
 > | `400`     | `fail`                 | wrong code |
 
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code></summary>
+<code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code>
 
 ##### Request
 
@@ -152,10 +138,7 @@
 > | `400`     | `email`                        | missing input value, blank input, invalid email format, no such user w/ the email  |
 > | `400`     | `password`                     | missing input value, blank input, wrong password                                   |
 
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code></summary>
+<code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code>
 
 ##### Request
 
@@ -189,10 +172,7 @@
 > | `400`     | `refresh`                      | missing input value, blank input                                      |
 > | `401`     | `detail` and `code`            | refresh token expired; user has to attempt a new login                |
 
-</details>
-
-<details>
- <summary><code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:</summary>
+<code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:
 
 ##### Request
 
@@ -220,10 +200,7 @@
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
-</details>
-
-<details>
- <summary><code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:</summary>
+<code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:
 
 ##### Request
 
@@ -257,10 +234,7 @@
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
-</details>
-
-<details>
- <summary><code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:</summary>
+<code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:
 
 ##### Request
 
@@ -286,10 +260,7 @@
 > | `200`     | None                           | Successfully changed                                                  |
 > | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15), same as the original nickname|
 
-</details>
-
-<details>
- <summary><code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:</summary>
+<code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:
 
 ##### Request
 
@@ -314,8 +285,6 @@
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
 > | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)              |
-
-</details>
 
 ***
 
