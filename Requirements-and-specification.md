@@ -10,8 +10,11 @@ There exists mobile apps that feature AAC, but apps that support Korean are rare
 Our service SpeechBuddy supports Korean, and features personalization through adding new symbols and performing dynamic weight updates that are used in the recommendation algorithm.
 ## Functional Requirements
 
-### User Cases
-
+### Use Cases
+- | a | a |
+  | a | a |
+  | a | a |
+  | a | a |
 ### User Stories
 
 ## Non-functional Requirements
