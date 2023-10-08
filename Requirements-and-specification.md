@@ -11,7 +11,6 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 ## Functional Requirements
 
 ### Use Cases
-|   |   |
 |---|---|
 |__Bold Key__| Value1 |
 | Normal Key | Value2 |
