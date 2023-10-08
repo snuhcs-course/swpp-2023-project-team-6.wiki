@@ -11,18 +11,45 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 ## Functional Requirements
 
 ### Use Cases
+- Communicate using symbols
 | | |
 |---|---|
-| Goal | Patron wishes to communicate with other people using symbols or the service that reads aloud the written text |
+| Goal | Patron wishes to communicate with other people using symbols |
 | Primary Actor | Patron |
-| Scope | TTS service and the service to choose symbols |
+| Scope | The service to choose symbols |
 | Level | User |
 | Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
 | Success End | Patron expresses his/her thoughts properly |
 | Failure End | Patron cannot express his/her thoughts properly |
 | Trigger | Patron logs into app(guest mode is okay too) |
-| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates the account.|
-| Extensions(Error Scenarios) | |
+| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />
+System verifies and creates the account.<br />
+Patron accesses the main screen.<br />
+Patron selects symbol list page.<br />
+Patron selects a sequence of symbols and show it to others. |
+| Extensions(Error Scenarios) | Password is incorrect.<br />
+Email address is invalid.|
+| Variations(Alternative Scenarios) | |
+
+- Communicate using TTS
+| | |
+|---|---|
+| Goal | Patron wishes to communicate with other people using the service that reads aloud the written text |
+| Primary Actor | Patron |
+| Scope | TTS service |
+| Level | User |
+| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode |
+| Success End | TTS reads aloud the user-written-text properly |
+| Failure End | TTS cannot read the user-written-text properly |
+| Trigger | Patron logs into app(guest mode is okay too) |
+| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />
+System verifies and creates the account.<br />
+Patron accesses the main screen.<br />
+Patron selects TTS page.<br />
+Patron writes down some text and presses the TTS speak button.<br />
+TTS reads aloud the text successfully. |
+| Extensions(Error Scenarios) | Password is incorrect.<br />
+Email address is invalid.|
 | Variations(Alternative Scenarios) | |
 
 ### User Stories
