@@ -6,7 +6,7 @@
 ![system_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/abd9430a-ea06-4644-a658-891cf41a101b)
 
 ### Class Diagrams and Data Models
-![frontend_classdiagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/144990005/5ce00f34-7096-4e98-856b-f3112a846896)
+![frontend_classdiagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/100818542/3aed102c-c4a6-4916-b31f-056edf56a6f4)
 
 ![backend class diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/01fbd289-dd09-4f7d-a067-af98dba51ca7)
 
