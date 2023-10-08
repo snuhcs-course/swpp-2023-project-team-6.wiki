@@ -11,26 +11,26 @@
 ![스키마 5차 수정(email_verification table 추가)_2](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/5db0fe72-0456-4612-a2af-d116090f9324)
 
 ### Implementation Details
-### API Specifications for SpeechBuddy
+#### API Specifications for SpeechBuddy
 
 - Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6
 
 ***
 
-### User
+#### User
 
 <details>
  <summary><code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code></summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "email": "string",
@@ -39,9 +39,9 @@
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -55,24 +55,24 @@
 <details>
  <summary><code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code></summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "email": "string"
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -84,15 +84,15 @@
 <details>
  <summary><code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code></summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "email": "string", // should be automatically set by frontend! not by a user!
@@ -100,9 +100,9 @@
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -116,15 +116,15 @@
 <details>
  <summary><code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code></summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "email": "string",
@@ -132,9 +132,9 @@
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Body
+###### Body
 > ```json
 > {
 >   "access": "string",
@@ -142,7 +142,7 @@
 > }
 > ```
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -155,31 +155,31 @@
 <details>
  <summary><code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code></summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "refresh": "string"
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Body
+###### Body
 > ```json
 > {
 >   "access": "string"
 > }
 > ```
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -192,7 +192,7 @@
 <details>
  <summary><code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:</summary>
 
-#### Request
+##### Request
 
 ##### Header
 
@@ -200,16 +200,16 @@
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "refresh": "string"
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -223,17 +223,17 @@
 <details>
  <summary><code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:</summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-#### Response
+##### Response
 
-##### Body
+###### Body
 
 > ```javascript
 > {
@@ -247,7 +247,7 @@
 > }
 > ```
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -260,24 +260,24 @@
 <details>
  <summary><code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:</summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "nickname": "string"
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -289,24 +289,24 @@
 <details>
  <summary><code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:</summary>
 
-#### Request
+##### Request
 
-##### Header
+###### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-##### Body
+###### Body
 > ```json
 > {
 >   "password": "string"
 > }
 > ```
 
-#### Response
+##### Response
 
-##### Status Code
+###### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -317,6 +317,6 @@
 
 ***
 
-### Symbol
+#### Symbol
 
 ## Testing Plan
