@@ -53,11 +53,28 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 | Level | User |
 | Precondition | Patron is at the setting page |
 | Success End | The personal information of the patron is updated to the server |
-| Failure End | The patron fails to update the personal information |
-| Trigger | Patron enters the email address and verification number |
-| Main Success Scenario | Patron enters the email address and verification number.<br />System verifies and allows him/her to modify personal information.<br />Patron changes personal information.<br />The modified information is updated to the server. |
-| Extensions(Error Scenarios) | Verification number is wrong.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.|
+| Failure End | Patron fails to update the personal information |
+| Trigger | Patron goes to 계정-비밀번호 변경하기 page, and enters the email address and verification number |
+| Main Success Scenario | Patron enters the email address and new password.<br />System verifies and allows him/her to modify personal information.<br />Patron changes personal information.<br />The modified information is updated to the server. |
+| Extensions(Error Scenarios) | Previous password is wrong.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.<br />The format of new password is invalid.->Patron is warned and tries again.|
 | Variations(Alternative Scenarios) | |
+
+- Backup personal settings
+
+| | |
+|---|---|
+| Goal | Patron wishes to backup the personal setting to the server |
+| Primary Actor | Patron |
+| Scope | Setting Page |
+| Level | User |
+| Precondition | Patron is at the setting page |
+| Success End | The personal information of the patron is updated to the server |
+| Failure End | Patron fails to update the personal information |
+| Trigger | Patron goes to 서버에 백업하기 page |
+| Main Success Scenario | |
+| Extensions(Error Scenarios) | |
+| Variations(Alternative Scenarios) | |
+
 
 ### User Stories / User Acceptance Criteria
 - As a registered user, I can authenticate my profile and change personal settings including nickname, email, and password. I can also backup my personal settings to the server as a registered user.<br>
