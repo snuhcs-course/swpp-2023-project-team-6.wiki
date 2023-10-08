@@ -11,7 +11,6 @@ Our service SpeechBuddy supports Korean, and features personalization through ad
 ## Functional Requirements
 
 ### Use Cases
-| | |
 |---|---|
 | Goal | Patron wishes to communicate with other people using symbols or the service that reads aloud the written text |
 | Primary Actor | Patron |
