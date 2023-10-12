@@ -40,7 +40,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code></summary>
+ <summary><code>POST</code> <code><b>/user/validateemail/signup/send/</b></code> <code>(sends verification code for signup via email)</code></summary>
 
 #### Request
 
@@ -65,6 +65,35 @@
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully sent)                                               |
 > | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
+
+</details>
+
+<details>
+ <summary><code>POST</code> <code><b>/user/validateemail/pw/send/</b></code> <code>(sends verification code for forgot-pw via email)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
+> ```json
+> {
+>   "email": "string"
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully sent)                                               |
+> | `400`     | `email`                 | missing input value, blank input, invalid email format, length error(✅len<=50), no such user w/ the email   |
 
 </details>
 
