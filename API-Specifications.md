@@ -334,3 +334,146 @@
 ***
 
 ### Symbol
+
+<details>
+ <summary><code>POST</code> <code><b>/favorite/backup/</b></code> <code>(backup user's favorite symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> {
+>   [
+>     {
+>       "id": int  // symbol id
+>     },
+>     {
+>       "id": int
+>     }...
+>   ]
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `id`                           | missing input value, blank input, invalid symbol                      |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>GET</code> <code><b>/favorite/backup/</b></code> <code>(get user's favorite symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+> ```javascript
+> {
+>   [
+>     {
+>       "id": int  // symbol id
+>     },
+>     {
+>       "id": int
+>     }...
+>   ]
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+
+***
+### Setting
+
+<details>
+ <summary><code>POST</code> <code><b>/setting/backup/</b></code> <code>(backup user's setting)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> {
+>   "display_mode": int,
+>   "default_menu": int
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `display_mode`                 | missing input value, blank input, invalid mode                        |
+> | `400`     | `default_menu`                 | missing input value, blank input, invalid menu                        |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>GET</code> <code><b>/setting/backup/</b></code> <code>(get user's setting)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+##### Body
+
+> ```javascript
+> {
+>   "display_mode": int,
+>   "default_menu": int
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
