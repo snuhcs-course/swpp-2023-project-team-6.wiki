@@ -336,7 +336,7 @@
 ### Symbol
 
 <details>
- <summary><code>POST</code> <code><b>/favorite/backup/</b></code> <code>(backup user's favorite symbols)</code> :lock:</summary>
+ <summary><code>POST</code> <code><b>/symbol/favorite/backup/</b></code> <code>(backup user's favorite symbols)</code> :lock:</summary>
 
 #### Request
 
@@ -374,7 +374,7 @@
 </details>
 
 <details>
- <summary><code>GET</code> <code><b>/favorite/backup/</b></code> <code>(get user's favorite symbols)</code> :lock:</summary>
+ <summary><code>GET</code> <code><b>/symbol/favorite/backup/</b></code> <code>(get user's favorite symbols)</code> :lock:</summary>
 
 #### Request
 
