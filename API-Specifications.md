@@ -98,7 +98,7 @@
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code></summary>
+ <summary><code>POST</code> <code><b>/user/validateemail/signup/accept/</b></code> <code>(checks email verification code for signup)</code></summary>
 
 #### Request
 
@@ -123,7 +123,46 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully checked)                                            |
-> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50), already taken|
+> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50)|
+> | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
+> | `400`     | `fail`                 | wrong code |
+
+</details>
+
+<details>
+ <summary><code>POST</code> <code><b>/user/validateemail/pw/accept/</b></code> <code>(checks email verification code for forgot-pw)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
+> ```json
+> {
+>   "email": "string", // should be automatically set by frontend! not by a user!
+>   "code": "string"
+> }
+> ```
+
+#### Response
+
+##### Body
+> ```json
+> {
+>   "access": "string"
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully checked)                                            |
+> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50)|
 > | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
 > | `400`     | `fail`                 | wrong code |
 
