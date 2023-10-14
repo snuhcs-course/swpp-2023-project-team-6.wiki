@@ -387,21 +387,26 @@
 
 ##### Body
 > ```json
-> {
->   [
->     {
->       "id": int  // symbol id
->     },
->     {
->       "id": int
->     }...
->   ]
-> }
+> If not empty,
+> [
+>   {
+>     "id": int  // symbol id
+>   },
+>   {
+>     "id": int
+>   }...
+> ]
+>
+>
+> If empty,
+> []
 > ```
 
 #### Response
 
 ##### Status Code
+
+Since request body is a list, "message" field is also a list when `id` raises an error
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
