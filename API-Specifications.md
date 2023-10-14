@@ -427,7 +427,7 @@
 
 > ```javascript
 > {
->   [
+>   "results": [
 >     {
 >       "id": int  // symbol id
 >     },
