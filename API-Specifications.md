@@ -370,6 +370,37 @@
 
 </details>
 
+<details>
+ <summary><code>POST</code> <code><b>/user/withdraw/</b></code> <code>(deletes user's account)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> {
+>   "refresh": "string"  // to be revoked
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK (successfully deleted)                                                     |
+> | `400`     | `refresh`                      | missing input value, blank input                                      |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
 ***
 
 ### Symbol
