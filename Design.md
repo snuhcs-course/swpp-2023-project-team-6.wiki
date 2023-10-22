@@ -16,19 +16,19 @@
 ### Implementation Details
 #### API Specifications for SpeechBuddy
 
-#### User
+### User
 
-<code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code>
+<code>POST</code> <code><b>/user/signup/</b></code> <code>(creates new user by signing up)</code></summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "email": "string",
@@ -37,9 +37,9 @@
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -48,43 +48,69 @@
 > | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)                           |
 > | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15)                                      |
 
-<code>POST</code> <code><b>/user/validateemail/send/</b></code> <code>(sends verification code via email)</code>
+<code>POST</code> <code><b>/user/validateemail/signup/send/</b></code> <code>(sends verification code for signup via email)</code></summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "email": "string"
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully sent)                                               |
 > | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
 
-<code>POST</code> <code><b>/user/validateemail/accept/</b></code> <code>(checks email verification code)</code>
+<code>POST</code> <code><b>/user/validateemail/pw/send/</b></code> <code>(sends verification code for forgot-pw via email)</code></summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-###### Body
+##### Body
+> ```json
+> {
+>   "email": "string"
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully sent)                                               |
+> | `400`     | `email`                 | missing input value, blank input, invalid email format, length error(✅len<=50), no such user w/ the email   |
+
+<code>POST</code> <code><b>/user/validateemail/signup/accept/</b></code> <code>(checks email verification code for signup)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
 > ```json
 > {
 >   "email": "string", // should be automatically set by frontend! not by a user!
@@ -92,28 +118,64 @@
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully checked)                                            |
-> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50), already taken|
+> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50)|
 > | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
 > | `400`     | `fail`                 | wrong code |
 
-<code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code>
+<code>POST</code> <code><b>/user/validateemail/pw/accept/</b></code> <code>(checks email verification code for forgot-pw)</code></summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-###### Body
+##### Body
+> ```json
+> {
+>   "email": "string", // should be automatically set by frontend! not by a user!
+>   "code": "string"
+> }
+> ```
+
+#### Response
+
+##### Body
+> ```json
+> {
+>   "access": "string"
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | N/A (successfully checked)                                            |
+> | `400`     | `email`                | missing input value, blank input, invalid email format, length error(✅len<=50)|
+> | `400`     | `code`                 | missing input value, blank input, length error(✅len==6) |
+> | `400`     | `fail`                 | wrong code |
+
+<code>POST</code> <code><b>/user/login/</b></code> <code>(creates new authorization tokens)</code></summary>
+
+#### Request
+
+##### Header
+
+> | Key       | Value     | Description                                                           |
+> |-----------|-----------|-----------------------------------------------------------------------|
+> | None      | None      | N/A                                                                   |
+
+##### Body
 > ```json
 > {
 >   "email": "string",
@@ -121,9 +183,9 @@
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Body
+##### Body
 > ```json
 > {
 >   "access": "string",
@@ -131,7 +193,7 @@
 > }
 > ```
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -139,33 +201,33 @@
 > | `400`     | `email`                        | missing input value, blank input, invalid email format, no such user w/ the email  |
 > | `400`     | `password`                     | missing input value, blank input, wrong password                                   |
 
-<code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code>
+<code>POST</code> <code><b>/user/refresh/</b></code> <code>(refreshes user's authorization tokens)</code></summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key       | Value     | Description                                                           |
 > |-----------|-----------|-----------------------------------------------------------------------|
 > | None      | None      | N/A                                                                   |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "refresh": "string"
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Body
+##### Body
 > ```json
 > {
 >   "access": "string"
 > }
 > ```
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -173,9 +235,9 @@
 > | `400`     | `refresh`                      | missing input value, blank input                                      |
 > | `401`     | `detail` and `code`            | refresh token expired; user has to attempt a new login                |
 
-<code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:
+<code>POST</code> <code><b>/user/logout/</b></code> <code>(deletes user's authorization tokens)</code> :lock:</summary>
 
-##### Request
+#### Request
 
 ##### Header
 
@@ -183,16 +245,16 @@
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "refresh": "string"
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -201,19 +263,19 @@
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
-<code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:
+<code>GET</code> <code><b>/user/profile/</b></code> <code>(gets user's profile)</code> :lock:</summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-##### Response
+#### Response
 
-###### Body
+##### Body
 
 > ```javascript
 > {
@@ -227,7 +289,7 @@
 > }
 > ```
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -235,57 +297,225 @@
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
-<code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:
+<code>PATCH</code> <code><b>/user/profile/nickname/</b></code> <code>(changes user's nickname)</code> :lock:</summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "nickname": "string"
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
 > | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15), same as the original nickname|
 
-<code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:
+<code>PATCH</code> <code><b>/user/profile/password/</b></code> <code>(changes user's password)</code> :lock:</summary>
 
-##### Request
+#### Request
 
-###### Header
+##### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-###### Body
+##### Body
 > ```json
 > {
 >   "password": "string"
 > }
 > ```
 
-##### Response
+#### Response
 
-###### Status Code
+##### Status Code
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
 > | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)              |
+
+<code>POST</code> <code><b>/user/withdraw/</b></code> <code>(deletes user's account)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access} | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> {
+>   "refresh": "string"  // to be revoked
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK (successfully deleted)                                                     |
+> | `400`     | `refresh`                      | missing input value, blank input                                      |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+***
+
+### Symbol
+
+<code>POST</code> <code><b>/symbol/favorite/backup/</b></code> <code>(backup user's favorite symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> If not empty,
+> [
+>   {
+>     "id": int  // symbol id
+>   },
+>   {
+>     "id": int
+>   }...
+> ]
+>
+>
+> If empty,
+> []
+> ```
+
+#### Response
+
+##### Status Code
+
+Since request body is a list, "message" field is also a list when `id` raises an error
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `id`                           | missing input value, blank input, invalid symbol                      |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+<code>GET</code> <code><b>/symbol/favorite/backup/</b></code> <code>(get user's favorite symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+> ```javascript
+> {
+>   "results": [
+>     {
+>       "id": int  // symbol id
+>     },
+>     {
+>       "id": int
+>     }...
+>   ]
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+
+***
+### Setting
+<code>POST</code> <code><b>/setting/backup/</b></code> <code>(backup user's setting)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```json
+> {
+>   "display_mode": int,
+>   "default_menu": int
+> }
+> ```
+
+#### Response
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `display_mode`                 | missing input value, blank input, invalid mode                        |
+> | `400`     | `default_menu`                 | missing input value, blank input, invalid menu                        |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+
+<code>GET</code> <code><b>/setting/backup/</b></code> <code>(get user's setting)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+##### Body
+
+> ```javascript
+> {
+>   "display_mode": int,
+>   "default_menu": int
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
 ***
 
