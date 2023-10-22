@@ -519,6 +519,4 @@ Since request body is a list, "message" field is also a list when `id` raises an
 
 ***
 
-#### Symbol
-
 ## Testing Plan
