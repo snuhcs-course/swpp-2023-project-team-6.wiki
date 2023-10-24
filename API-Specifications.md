@@ -33,8 +33,10 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `201`     | None                           | Successfully created                                                                   |
-> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
-> | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)                           |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50)|
+> | `400`     | `already_taken`                | email is already taken by another user    |
+> | `400`     | `password`                     | missing input value, blank input             |
+> | `400`     | `short_pw`                     | short password length(✅len>=8)    |
 > | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15)                                      |
 
 </details>
@@ -64,7 +66,8 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully sent)                                               |
-> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50), already taken   |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format, length error(✅len<=50)|
+> | `400`     | `already_taken`             | email is already taken by another user   |
 
 </details>
 
@@ -93,7 +96,8 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | N/A (successfully sent)                                               |
-> | `400`     | `email`                 | missing input value, blank input, invalid email format, length error(✅len<=50), no such user w/ the email   |
+> | `400`     | `email`                 | missing input value, blank input, invalid email format, length error(✅len<=50)|
+> | `400`     | `no_user`               | no such user w/ the email   |
 
 </details>
 
@@ -202,8 +206,10 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `email`                        | missing input value, blank input, invalid email format, no such user w/ the email  |
-> | `400`     | `password`                     | missing input value, blank input, wrong password                                   |
+> | `400`     | `email`                        | missing input value, blank input, invalid email format|
+> | `400`     | `wrong_email`                  | no such user w/ the email  |
+> | `400`     | `password`                     | missing input value, blank input                                   |
+> | `400`     | `wrong_password`               | wrong password for the email  |
 
 </details>
 
@@ -337,7 +343,8 @@
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
-> | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15), same as the original nickname|
+> | `400`     | `nickname`                     | missing input value, blank input, length error(✅len<=15) |
+> | `400`     | `same`                         | same as the original nickname |
 
 </details>
 
@@ -367,6 +374,7 @@
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | Successfully changed                                                  |
 > | `400`     | `password`                     | missing input value, blank input, length error(✅len>=8)              |
+> | `400`     | `short_pw`                 | short password length(✅len>=8)    |
 
 </details>
 
