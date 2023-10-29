@@ -613,7 +613,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 </details>
 
 <details>
- <summary><code>POST</code> <code><b>/symbol/enable/</b></code> <code>(validate user's custom symbols)</code> :lock:</summary>
+ <summary><code>POST</code> <code><b>/symbol/enable/</b></code> <code>(backup user's custom symbols list(validate and delete))</code> :lock:</summary>
 
 #### Request
 
