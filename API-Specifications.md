@@ -435,12 +435,13 @@ e.g. /symbol/favorite/backup/?id=18&id=1&id=2
 
 ##### Status Code
 
-Since request body is a list, "message" field is also a list when `id` raises an error
+Since multiple parameters can be passed, "message" field is also a list when `id` raises an error
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
-> | `400`     | `id`                           | missing input value, blank input, invalid symbol                      |
+> | `400`     | `id`                           | missing input value, blank input, no such symbol                      |
+> | `400`     | `not_mine`                     | the requested symbol is created by another user             |
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
@@ -514,7 +515,6 @@ Since request body is a list, "message" field is also a list when `id` raises an
 
 ##### Status Code
 
-Since request body is a list, "message" field is also a list when `id` raises an error
 
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
@@ -527,6 +527,125 @@ Since request body is a list, "message" field is also a list when `id` raises an
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
 </details>
+
+<details>
+ <summary><code>GET</code> <code><b>/symbol/</b></code> <code>(get all of the user's valid custom symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+> ```javascript
+>{
+>    "my_symbols": [
+>        {
+>            "id": int,
+>            "text": string,
+>            "category": int,
+>            "image": string(image url),
+>            "created_at": string(datetime)
+>        },
+>        {
+>            "id": int,
+>            "text": string,
+>            "category": int,
+>            "image": string(image url),
+>            "created_at": string(datetime)
+>        }...
+>    ]
+>}
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>GET</code> <code><b>/symbol/int:pk/</b></code> <code>(get user's specific custom symbol)</code> :lock:</summary>
+ 
+ pk is the symbol_id(int)
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+> ```javascript
+>{
+>    "my_symbol": {
+>       "id": int, // same as the pk value
+>       "text": string,
+>       "category": int,
+>       "image": string(image url),
+>       "created_at": string(datetime)
+>     }
+>}
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `pk`                           | no such symbol                                         |
+> | `400`     | `not_mine`                     | the requested symbol is created by another user                         |
+> | `400`     | `invalid`                      | the symbol is not valid yet(is_valid==False)                       |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>POST</code> <code><b>/symbol/enable/</b></code> <code>(validate user's custom symbols)</code> :lock:</summary>
+
+#### Request
+
+##### Params
+> | name  | Type      | Datatype                                | Description                 |
+> |-------|-----------|-----------------------------------------|-----------------------------|
+> | id    | optional  | int                                     | custom symbol ids|
+e.g. /symbol/enable/?id=18&id=1&id=2
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+
+#### Response
+
+##### Status Code
+
+Since multiple parameters can be passed, "message" field is also a list when `id` raises an error
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `id`                           | missing input value, blank input, no such symbol, default symbol      |
+> | `400`     | `not_mine`                     | the requested symbol is created by another user           |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
 
 
 ***
