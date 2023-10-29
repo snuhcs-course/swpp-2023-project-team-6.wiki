@@ -418,28 +418,18 @@
 
 #### Request
 
+##### Params
+> | name  | Type      | Datatype                                | Description                 |
+> |-------|-----------|-----------------------------------------|-----------------------------|
+> | id    | optional  | int                                     |favorite symbol ids|
+e.g. /symbol/favorite/backup/?id=18&id=1&id=2
+
 ##### Header
 
 > | Key           | Value                | Description                                                           |
 > |---------------|----------------------|-----------------------------------------------------------------------|
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
-##### Body
-> ```json
-> If not empty,
-> [
->   {
->     "id": int  // symbol id
->   },
->   {
->     "id": int
->   }...
-> ]
->
->
-> If empty,
-> []
-> ```
 
 #### Response
 
@@ -487,6 +477,52 @@ Since request body is a list, "message" field is also a list when `id` raises an
 > | Code      | key of Message                 | Description                                                           |
 > |-----------|--------------------------------|-----------------------------------------------------------------------|
 > | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>POST</code> <code><b>/symbol/backup/</b></code> <code>(backup user's symbol)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```
+> multipart/form-data
+>
+> "text" : string
+> "category" : int
+> "image" : image file
+>
+> ```
+
+#### Response
+
+> ```javascript
+> {
+>   "id": int  // symbol id
+> }
+> ```
+
+
+##### Status Code
+
+Since request body is a list, "message" field is also a list when `id` raises an error
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `text`                         | missing input value, blank input                      |
+> | `400`     | `long_text`                    | word text is too long                  |
+> | `400`     | `category`                     | missing input value, blank input, invalid category                    |
+> | `400`     | `image`                        | missing input value                  |
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
