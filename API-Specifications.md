@@ -422,7 +422,7 @@
 > | name  | Type      | Datatype                                | Description                 |
 > |-------|-----------|-----------------------------------------|-----------------------------|
 > | id    | optional  | int                                     |favorite symbol ids|
-e.g. /symbol/favorite/backup/?id=18&id=1&id=2
+e.g. /symbol/favorite/backup/?id=18,1,2
 
 ##### Header
 
@@ -621,7 +621,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > | name  | Type      | Datatype                                | Description                 |
 > |-------|-----------|-----------------------------------------|-----------------------------|
 > | id    | optional  | int                                     | custom symbol ids|
-e.g. /symbol/enable/?id=18&id=1&id=2
+e.g. /symbol/enable/?id=18,1,2
 
 ##### Header
 
