@@ -1,4 +1,10 @@
 ## Document Revision History
+> | Version   | Date            | Message                                                               |
+> |-----------|-----------------|-----------------------------------------------------------------------|
+> | 1.0       | 2023-10-08      | initial                                                               |
+> | 1.1       | 2023-10-18      | edit class diagram and data models                                    |
+> | 1.2       | 2023-10-20      | edit API                                                              |
+> | 1.3       | 2023-11-05      | edit testing plan                                                     |
 
 ## System Design
 
@@ -525,79 +531,13 @@ Since request body is a list, "message" field is also a list when `id` raises an
 <br/>
 ex)`should return response with auth token dto when request is valid`()
 
-### View Model Test
-#### Login View Model Test
-##### Test Cases
->     fun `should set invalid email before login click when set email is called with invalid email`() 
->     fun `should set valid email before login click when set email is called with valid email`() 
->     fun `should set error type email after login click when set email is called with invalid email`() 
->     fun `should set error type null after login click when invalid email is changed to valid email`() 
->     fun `should set error type email after login click when set email is called with unregistered email`() 
->     fun `should set error type null after login click when unregistered email is changed to valid email`() 
->     fun `should set error type not email after login click when set email is called with valid email`() 
->     fun `should set error type not email after login click when valid email is changed to invalid email`() 
->     fun `should set short password before login click when set password is called with short email`() 
->     fun `should set valid password before login click when set password is called with valid email`() 
->     fun `should set error type password after login click when set password is called with short password`() 
->     fun `should set error type null after login click when short password is changed to valid password`() 
->     fun `should set error type password after login click when set password is called with wrong password`() 
->     fun `should set error type null after login click when wrong password is changed to valid password`() 
->     fun `should set error type email when login is called with invalid email, short password`() 
->     fun `should set error type email when login is called with invalid email, valid password`() 
->     fun `should set error type email when login is called with unregistered email, short password`() 
->     fun `should set error type email when login is called with unregistered email, valid password`() 
->     fun `should set error type password when login is called with valid email, short password`() 
->     fun `should set error type password when login is called with valid email, wrong password`()
->     fun `should login success when login is called with valid email, valid password`() 
+### Unit Testing & Integration Testing
 
-#### Signup View Model Test
-##### Test Cases
->     fun `should set empty nickname before signup click when set nickname is called with empty nickname`() 
->     fun `should set long nickname before signup click when set nickname is called with long nickname`() 
->     fun `should set valid nickname before signup click when set nickname is called with valid nickname`() 
->     fun `should set error type nickname after signup click when set nickname is called with empty nickname`() 
->     fun `should set error type null after signup click when empty nickname is changed to valid nickname`() 
->     fun `should set error type nickname after signup click when set nickname is called with long nickname`() 
->     fun `should set error type null after signup click when long nickname is changed to valid nickname`() 
->     fun `should set error type not nickname after signup click when set nickname is called with valid nickname`() 
->     fun `should set error type not nickname after signup click when valid nickname is changed to invalid nickname`() 
->     fun `should set short password before signup click when set password is called with short password`() 
->     fun `should set valid password before signup click when set password is called with valid password`() 
->     fun `should set error type password after signup click when set password is called with short password`() 
->     fun `should set error type null after signup click when short password is changed to valid password`() 
->     fun `should set error type not password after signup click when set password is called with valid password`() 
->     fun `should set error type not password after signup click when valid password is changed to invalid password`() 
->     fun `should set invalid password check before signup click when set password check is called with invalid password check`() 
->     fun `should set valid password check before signup click when set password check is called with valid password check`() 
->     fun `should set error type email after signup click when set password check is called with invalid password check`() 
->     fun `should set error type null after signup click when invalid password check is changed to valid password check`() 
->     fun `should set error type not email after signup click when set password check is called with valid password check`() 
->     fun `should set error type not email after signup click when valid set password check is changed to invalid password check`() 
->     fun `should set error type nickname when signup is called with empty nickname, short password, invalid password check`() 
->     fun `should set error type nickname when signup is called with empty nickname, short password, valid password check`() 
->     fun `should set error type nickname when signup is called with empty nickname, valid password, invalid password check`() 
->     fun `should set error type nickname when signup is called with empty nickname, valid password, valid password check`() 
->     fun `should set error type nickname when signup is called with long nickname, short password, invalid password check`() 
->     fun `should set error type nickname when signup is called with long nickname, short password, valid password check`() 
->     fun `should set error type nickname when signup is called with long nickname, valid password, invalid password check`() 
->     fun `should set error type nickname when signup is called with long nickname, valid password, valid password check`() 
->     fun `should set error type password when signup is called with valid nickname, short password, invalid password check`()
->     fun `should set error type password when signup is called with valid nickname, short password, valid password check`() 
->     fun `should set error type password check when signup is called with valid nickname, valid password, invalid password check`() 
->     fun `should signup success when signup is called with valid nickname, valid password, valid password check`()
->     fun `should clear all input fields when clear input is called`() 
-
-#### Email Verification View Model Test
-
-#### Reset Password View Model Test
-
-### Integration Test
-
-
-
-### authRepository Test
-### authTokenRemoteSource Test
-### authService Test
-
+### Acceptance Testing
+* Coverage Goal:
+  * BackEnd > 80%
+* FrameWork:
+  * FrontEnd: 
+  * BackEnd:
 
  
