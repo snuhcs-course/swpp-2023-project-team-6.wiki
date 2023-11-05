@@ -4,7 +4,7 @@
 > | 1.0       | 2023-10-08      | initial                                                               |
 > | 1.1       | 2023-10-18      | edit class diagram and data models                                    |
 > | 1.2       | 2023-10-20      | edit API                                                              |
-> | 1.3       | 2023-11-05      | edit testing plan and backend data model                              |
+> | 1.3       | 2023-11-05      | edit system design and testing plan                                   |
 
 ## System Design
 
@@ -17,9 +17,9 @@
 ### Class Diagrams and Data Models
 ![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/52960bac-4365-4597-8a97-e073171480b3)
 
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/488afa5c-300b-47a7-908c-8f9cba37b378)
+![backend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/488afa5c-300b-47a7-908c-8f9cba37b378)
 
-![db_schema](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
+![data_models](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
 
 ### Implementation Details
 #### API Specifications for SpeechBuddy
