@@ -1,6 +1,6 @@
 ## API Specifications for SpeechBuddy
 
-- Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6
+Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6
 
 ***
 
