@@ -8,16 +8,18 @@
 
 ## System Design
 
-### System Architecture
-![system_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/abd9430a-ea06-4644-a658-891cf41a101b)
+### Tech Stack
+![tech_stack](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/100818542/1c9500c3-6a6e-4549-8871-d7efbf74bcdb)
 
+### System Architecture
+![system_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/100818542/6e810ee8-a75d-480e-b2f0-24f82ab60c78)
 
 ### Class Diagrams and Data Models
-![Frontend Class Diagram (Light)](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/52960bac-4365-4597-8a97-e073171480b3)
+![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/52960bac-4365-4597-8a97-e073171480b3)
 
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/488afa5c-300b-47a7-908c-8f9cba37b378)
 
-![스키마](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
+![db_schema](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
 
 ### Implementation Details
 #### API Specifications for SpeechBuddy
