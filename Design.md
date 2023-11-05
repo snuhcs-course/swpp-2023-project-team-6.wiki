@@ -21,8 +21,10 @@
 
 ![data_models](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
 
-### Implementation Details
-#### [API Specifications for SpeechBuddy](https://github.com/snuhcs-course/swpp-2023-project-team-6/wiki/API-Specifications)
+## Implementation Details
+### API Specifications
+
+SpeechBuddy uses RESTful API for communication between the client and the server. Implementation details can be found in [a dedicated wiki page](https://github.com/snuhcs-course/swpp-2023-project-team-6/wiki/API-Specifications) for RESTful API design.
 
 ## Testing Plan
 ### Test function naming convention
