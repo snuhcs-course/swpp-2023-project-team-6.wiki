@@ -21,18 +21,19 @@ SpeechBuddy supports Korean and features personalized next word prediction by pe
 ## Functional Requirements
 
 ### Use Cases
+
 - Communicate using symbols
-> | Goal | Patron wishes to communicate with other people using symbols. |
-> | Primary Actor | Patron |
-> | Scope | The service to choose symbols |
-> | Level | User |
-> | Precondition | Patron is at the screen choosing whether to sign up or to use guest mode. |
-> | Success End | Patron expresses his/her thoughts properly. |
-> | Failure End | Patron cannot express his/her thoughts properly. |
-> | Trigger | Patron logs into app(guest mode is okay too). |
-> | Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates > the account.<br />Patron accesses the main screen.<br />Patron selects symbol list page.<br />Patron selects a sequence of symbols and show it to others. |
-> | Extensions(Error Scenarios) | Password is incorrect.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.|
-> | Variations(Alternative Scenarios) | |
+| Goal | Patron wishes to communicate with other people using symbols. |
+| Primary Actor | Patron |
+| Scope | The service to choose symbols |
+| Level | User |
+| Precondition | Patron is at the screen choosing whether to sign up or to use guest mode. |
+| Success End | Patron expresses his/her thoughts properly. |
+| Failure End | Patron cannot express his/her thoughts properly. |
+| Trigger | Patron logs into app(guest mode is okay too). |
+| Main Success Scenario | Patron registers for the account with email address, nickname, and password.<br />System verifies and creates > the account.<br />Patron accesses the main screen.<br />Patron selects symbol list page.<br />Patron selects a sequence of symbols and show it to others. |
+| Extensions(Error Scenarios) | Password is incorrect.->Patron is warned and tries again.<br />Email address is invalid.->Patron is warned and tries again.|
+| Variations(Alternative Scenarios) | |
 
 - Communicate using TTS
 
