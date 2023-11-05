@@ -31,7 +31,7 @@ SpeechBuddy uses RESTful API for communication between the client and the server
 We aim to maintain a test coverage of at least 80% for both frontend and backend parts of our project. The framework to be used are:
 * Frontend (Android)
   * JUnit4
-  * MockK
+  * MockK (Mocking library for Kotlin)
 * Backend (Django)
   * Django Unit Test Framework
 
@@ -46,6 +46,7 @@ We plan to employ UI testing to our project as a type of integration test. We wi
   * (Given) 
   * (When) 
   * (Then) 
+
 2. Related Features : 
 * User Acceptance Criteria
   * (Given) 
