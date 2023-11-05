@@ -27,19 +27,20 @@
 SpeechBuddy uses RESTful API for communication between the client and the server. Implementation details can be found in [a dedicated wiki page](https://github.com/snuhcs-course/swpp-2023-project-team-6/wiki/API-Specifications) for RESTful API design.
 
 ## Testing Plan
-### Test function naming convention
-`should (expected behavior) when (state under test)`
-<br/>
-ex)`should return response with auth token dto when request is valid`()
 
-### Unit Testing & Integration Testing
-* Coverage Goal:
-  * BackEnd > 80%
-* FrameWork:
-  * FrontEnd: Android studio JUnit4, MockK
-  * BackEnd: pytest
+We aim to maintain a test coverage of at least 80% for both frontend and backend parts of our project. The framework to be used are:
+* Frontend (Android)
+  * JUnit4
+  * MockK
+* Backend (Django)
+  * Django Unit Test Framework
 
-### Acceptance Testing
+### Integration Test
+
+We plan to employ UI testing to our project as a type of integration test. We will use the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
+
+### User Acceptance Test
+
 1. Related Features : 
 * User Acceptance Criteria
   * (Given) 
