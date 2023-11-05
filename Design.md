@@ -520,6 +520,10 @@ Since request body is a list, "message" field is also a list when `id` raises an
 ***
 
 ## Testing Plan
+### Test function naming convention
+`should (expected behavior) when (state under test)`
+ex)`should return response with auth token dto when request is valid`()
+
 ### View Model Test
 #### Login View Model Test
 ##### Test Cases
@@ -545,21 +549,19 @@ Since request body is a list, "message" field is also a list when `id` raises an
 >     fun `should set error type password when login is called with valid email, wrong password`()
 >     fun `should login success when login is called with valid email, valid password`() 
 
-
-
-
-
-
-
 #### Signup View Model Test
 
 #### Email Verification View Model Test
 
 #### Reset Password View Model Test
 
+### Integration Test
+
+
+
 ### authRepository Test
 ### authTokenRemoteSource Test
 ### authService Test
 
-### Integration Test
+
  
