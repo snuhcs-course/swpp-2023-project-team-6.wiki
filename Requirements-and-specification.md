@@ -2,17 +2,22 @@
 > | Version   | Date            | Message                                                               |
 > |-----------|-----------------|-----------------------------------------------------------------------|
 > | 1.0       | 2023-10-08      | initial                                                               |
-> | 1.1       | 2023-10-18      | edit user case                                                        |
+> | 1.1       | 2023-10-18      | edit use cases                                                       |
+> | 1.2       | 2023-11-05      | edit use cases                                                       |
 
 ## Project Abstract
-There are some people in our society who have impairments in production of speaking language. Our main goal is to design a service that implements AAC(Augmentative and Alternative Communication), so that such people can get assistance and communicate with others more easily. Our service SpeechBuddy has mainly two features. First, it provides a fixed set of words and symbols. Users can also add their own word-symbol pairs and manage 'favorites'. Users can choose word-symbol pairs sequentially, so that they can express their thoughts to others by showing the combination of words displayed on the screen. And most importantly they can get recommendations(predictions) of what word they would choose to speak in the context based on their history. Second, users can also type text manually and let the TTS speak. In these ways, SpeechBuddy helps both types of users; people who have difficulty in processing linguistic thoughts, and people who can write what they think properly but have trouble with speaking.
+Our main goal is to design a service that implements AAC(Augmentative and Alternative Communication), so that people with speech impairments can get assistance and communicate with others more easily. Our service, SpeechBuddy, has two main features. First, users can communicate with others via various symbols provided by our service. They can also add their own symbols with their own pictures. With this wide range of symbols, users can simply select symbols to generate long utterances in which they can express their own thoughts and feelings. SpeechBuddy also provides a 'favorite' option for symbols so that users can easily search for their most frequently used ones. Most importantly, SpeechBuddy also provides next symbol prediction based on personalized preference which will free the users from the cumbersome task of scrolling through the entire list of symbols to find one. Second, users can also type manually to use the text-to-speech service that SpeechBuddy provides. For users with speech impairments but with the perfectly fine ability to type on their mobile devices, this is the better option to go.
 
-## Customer
-- People who have difficulty in processing linguistic thoughts
-- People who can write what they think properly but have trouble with speaking
+## Customers
+
+- People with language disorders/impairments
+- People with speech impairments (but capable of typing on mobile devices)
+
 ## Competitive Landscape
-There exists mobile apps that feature AAC, but apps that support Korean are rare. Also, though some apps provide word prediction, they basically rely on fixed weights.
-Our service SpeechBuddy supports Korean, and features personalization through adding new symbols and performing dynamic weight updates that are used in the recommendation algorithm.
+
+There are already multiple mobile apps that feature AAC, but apps that support Korean are rare. Plus, although some AAC apps provide next word prediction, they don't utilize personal preference to feed into the prediction algorithm.
+SpeechBuddy supports Korean and features personalized next word prediction by performing dynamic weight updates that are maintained per user.
+
 ## Functional Requirements
 
 ### Use Cases
