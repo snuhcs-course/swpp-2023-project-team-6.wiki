@@ -522,7 +522,7 @@ Since request body is a list, "message" field is also a list when `id` raises an
 ## Testing Plan
 ### View Model Test
 #### Login View Model Test
-##### function
+##### Test Cases
 >     fun `should set invalid email before login click when set email is called with invalid email`() 
 >     fun `should set valid email before login click when set email is called with valid email`() 
 >     fun `should set error type email after login click when set email is called with invalid email`() 
