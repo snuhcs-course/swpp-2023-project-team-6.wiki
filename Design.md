@@ -523,12 +523,33 @@ Since request body is a list, "message" field is also a list when `id` raises an
 ### View Model Test
 #### Login View Model Test
 ##### function
-> 
-> 
-> 
-> 
-> 
-#### Login View Model Test
+>     fun `should set invalid email before login click when set email is called with invalid email`() 
+>     fun `should set valid email before login click when set email is called with valid email`() 
+>     fun `should set error type email after login click when set email is called with invalid email`() 
+>     fun `should set error type null after login click when invalid email is changed to valid email`() 
+>     fun `should set error type email after login click when set email is called with unregistered email`() 
+>     fun `should set error type null after login click when unregistered email is changed to valid email`() 
+>     fun `should set error type not email after login click when set email is called with valid email`() 
+>     fun `should set error type not email after login click when valid email is changed to invalid email`() 
+>     fun `should set short password before login click when set password is called with short email`() 
+>     fun `should set valid password before login click when set password is called with valid email`() 
+>     fun `should set error type password after login click when set password is called with short password`() 
+>     fun `should set error type null after login click when short password is changed to valid password`() 
+>     fun `should set error type password after login click when set password is called with wrong password`() 
+>     fun `should set error type null after login click when wrong password is changed to valid password`() 
+>     fun `should set error type email when login is called with invalid email, short password`() 
+>     fun `should set error type email when login is called with invalid email, valid password`() 
+>     fun `should set error type email when login is called with unregistered email, short password`() 
+>     fun `should set error type email when login is called with unregistered email, valid password`() 
+>     fun `should set error type password when login is called with valid email, short password`() 
+>     fun `should set error type password when login is called with valid email, wrong password`()
+>     fun `should login success when login is called with valid email, valid password`() 
+
+
+
+
+
+
 
 #### Signup View Model Test
 
