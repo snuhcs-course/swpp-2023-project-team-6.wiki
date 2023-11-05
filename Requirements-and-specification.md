@@ -23,7 +23,6 @@ SpeechBuddy supports Korean and features personalized next word prediction by pe
 ### Use Cases
 - Communicate using symbols
 
-| | |
 |---|---|
 | Goal | Patron wishes to communicate with other people using symbols. |
 | Primary Actor | Patron |
