@@ -548,7 +548,7 @@ ex)`should return response with auth token dto when request is valid`()
 >     fun `should set error type email when login is called with unregistered email, valid password`() 
 >     fun `should set error type password when login is called with valid email, short password`() 
 >     fun `should set error type password when login is called with valid email, wrong password`()
-> fun `should login success when login is called with valid email, valid password`() 
+>     fun `should login success when login is called with valid email, valid password`() 
 
 #### Signup View Model Test
 ##### Test Cases
