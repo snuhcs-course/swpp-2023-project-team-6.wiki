@@ -521,7 +521,9 @@ Since request body is a list, "message" field is also a list when `id` raises an
 
 ## Testing Plan
 ### Test function naming convention
-`should (expected behavior) when (state under test)` (ex)`should return response with auth token dto when request is valid`()
+`should (expected behavior) when (state under test)`
+<br/>
+ex)`should return response with auth token dto when request is valid`()
 
 ### View Model Test
 #### Login View Model Test
