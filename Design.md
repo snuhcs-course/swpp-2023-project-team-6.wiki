@@ -539,6 +539,9 @@ ex)`should return response with auth token dto when request is valid`()
   * BackEnd: pytest
 
 ### Acceptance Testing
-
+1. As an infrequent reader, I want to read a summary of the content in the book up to the part I read, so that I can recall what I read last time.
+* (Given) The user already logged-in, have some books in “My Library”, and have read some parts of the book.
+* (When) the user asks for the summary of the book.
+* (Then) the summary is generated for the user.
 
  
