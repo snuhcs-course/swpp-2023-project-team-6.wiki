@@ -532,12 +532,13 @@ Since request body is a list, "message" field is also a list when `id` raises an
 ex)`should return response with auth token dto when request is valid`()
 
 ### Unit Testing & Integration Testing
-
-### Acceptance Testing
 * Coverage Goal:
   * BackEnd > 80%
 * FrameWork:
-  * FrontEnd: 
-  * BackEnd:
+  * FrontEnd: Android studio JUnit4, MockK
+  * BackEnd: pytest
+
+### Acceptance Testing
+
 
  
