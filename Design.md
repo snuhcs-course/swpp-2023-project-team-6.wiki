@@ -33,6 +33,8 @@ SpeechBuddy uses RESTful API for communication between the client and the server
 
 ## Testing Plan
 
+### Unit Test
+
 We aim to maintain a test coverage of at least 80% for both frontend and backend parts of our project. The framework to be used are:
 
 - Frontend (Android)
