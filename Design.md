@@ -58,7 +58,7 @@ We plan to proceed the User Acceptance Test (UAT) with the below five user stori
    As a user who frequently uses a small set of symbols, I can add those symbols to my favorite list and find them easily later by choosing the "show favorite symbols only" menu.
 
 3. Related Features : Symbol selection, Next word prediction <br>
-   As a user who cannot quickly think what to say next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.
+   As a user who cannot quickly find symbols to choose next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.
 
 4. Related Features : Text-to-speech <br>
    As a person with speech impairment, I want to write down my thoughts and want them to be read aloud, so that I can convey my ideas to others, using sound.
