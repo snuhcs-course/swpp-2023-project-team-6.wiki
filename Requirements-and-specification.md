@@ -98,7 +98,7 @@ SpeechBuddy supports Korean and features personalized next word prediction by pe
   Scenario :
   Given a situation where the user tries to find a symbol in the list to express his/her thoughts, when the user types for a specific query to search for the symbol in mind, the user must be able to easily find it in the search result.
 
-- As a user who cannot quickly think what I should say next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.<br>
+- As a user who cannot quickly find symbols to choose next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.<br>
   Scenario :
   Given a situation where the user has some symbol selecting history, when he/she goes to the symbol selection sector, then he/she is able to see symbols sorted by the recommendation algorithm.
 
