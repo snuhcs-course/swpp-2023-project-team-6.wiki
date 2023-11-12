@@ -6,6 +6,7 @@
 > | 1.1     | 2023-10-18 | edit class diagram and data models  |
 > | 1.2     | 2023-10-20 | edit API                            |
 > | 1.3     | 2023-11-05 | edit system design and testing plan |
+> | 1.4     | 2023-11-12 | update user stories and user acceptance criteria |
 
 ## System Design
 
@@ -49,19 +50,39 @@ We plan to employ UI testing to our project as a type of integration test. We wi
 
 ### User Acceptance Test
 
-We plan to proceed the User Acceptance Test (UAT) with the below five user stories.
+We plan to proceed the User Acceptance Test (UAT) with the five user stories and user acceptance criteria below.
 
-1. Related Features : Symbol selection, Search <br>
-   As a user who is looking for the right symbol to choose next, I can search for the specific category/symbol in mind to find the symbol.
+1. Related Features : Symbol selection, Next word prediction <br>
+As a user who relies on symbol selection for communication and faces challenges in promptly finding the next symbol, I can benefit from next-symbol recommendation algorithm based on my usage history, so that I can enjoy a faster and more efficient communication.<br>
+  Scenario : Users should experience personalized next-symbol recommendations(predictions) to enhance communication efficiency<br>
+  Given that a user has frequently selected "가져와주세요" after choosing "가방" to express "가방 가져와주세요"<br>
+  When he/she selects "가방" to convey "가방 가져와주세요" again<br>
+  Then he/she should observe "가져와주세요" positioned on top of the symbol list, followed by subsequent symbols that are arranged based on the recommendation algorithm.
 
-2. Related Features : Symbol selection, Add to favorites <br>
-   As a user who frequently uses a small set of symbols, I can add those symbols to my favorite list and find them easily later by choosing the "show favorite symbols only" menu.
+2. Related Features : Symbol selection, Search <br>
+As a user who wants to look for a specific symbol to choose subsequently, I can search for a particular symbol or category in mind by typing, so that I can find the optimum symbol for me.<br>
+  Scenario : Users should be able to search and find a specific symbol to express their thoughts<br>
+  Given a situation where a user tries to find "더워요" symbol<br>
+  When the user types "더" to search for the "더워요" symbol<br>
+  Then he/she must be able to easily find the symbol in the search result.
 
-3. Related Features : Symbol selection, Next word prediction <br>
-   As a user who cannot quickly find symbols to choose next, I want to receive recommendations of symbols depending on my history, so that I can get assistance in communicating with others.
+3. Related Features : Symbol selection, Add to favorites <br>
+As a user who has frequently-used set of symbols, I can add those symbols to my favorites list, so that I can find them easily later.<br>
+  Scenario : Symbols that are frequently used should be more easily accessible<br>
+  Given a context where a user consistently utilizes a small set of symbols<br>
+  When the user touches the heart icon on the upper right of the symbol, the symbol is added to his/her favorite list<br>
+  Then the user should be able to conveniently find these preferred symbols by selecting the "show favorite symbols only" menu.
 
 4. Related Features : Text-to-speech <br>
-   As a person with speech impairment, I want to write down my thoughts and want them to be read aloud, so that I can convey my ideas to others, using sound.
+As a user who is physically unable to produce sounds, I can write down my thoughts and make them to be read aloud using TTS feature, so that I can convey my ideas to others, using sound.<br>
+  Scenario : Those with speech impairment should be able to express themselves out loud<br>
+  Given that a person who has difficulty in uttering needs to attract other's attention to inform that he/she needs help<br>
+  When he/she writes “도와주세요” in TTS screen of our app<br>
+  Then the app should read aloud the phrase on behalf of him/her.
 
 5. Related Features : Symbol creation <br>
-   As a user who wants to express creative thoughts, I can add new symbols to the list by uploading my own photos that I took and have them converted into symbols.
+As a user who wants to express creative thoughts, I can add new symbols to the symbol list by uploading my own photos and have them converted into new symbols, so that I can freely express my own ideas using new symbols.<br>
+  Scenario : Users should have the ability to personalize symbol lists based on their preferences<br>
+  Given a context where the user tries to find a symbol in the list to express his/her thoughts but can’t find one<br>
+  When the user navigates to the ‘symbol creation’ screen, uploads his/her own photo from the gallery, provides name and category for the photo, and have them converted into a new symbol to be added into the symbol list,<br>
+  Then the new symbol should be displayed in the symbol list of ‘symbol selection’ screen.
