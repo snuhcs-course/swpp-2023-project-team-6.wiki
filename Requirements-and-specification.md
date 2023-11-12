@@ -5,7 +5,7 @@
 > | 1.0     | 2023-10-08 | initial           |
 > | 1.1     | 2023-10-18 | edit use cases    |
 > | 1.2     | 2023-11-05 | edit user stories |
-> | 1.3     | 2023-11-12 | supplement stories & user acceptance criteria|
+> | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria|
 
 ## Project Abstract
 
