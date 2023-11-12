@@ -5,7 +5,7 @@
 > | 1.0     | 2023-10-08 | initial           |
 > | 1.1     | 2023-10-18 | edit use cases    |
 > | 1.2     | 2023-11-05 | edit user stories |
-> | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria|
+> | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria, update customers|
 
 ## Project Abstract
 
@@ -13,8 +13,9 @@ Our main goal is to design a service that implements AAC(Augmentative and Altern
 
 ## Customers
 
-- People with language disorders/impairments
-- People with speech impairments (but capable of typing on mobile devices)
+People with language disorders/impairments
+- People who are physically unable to produce sounds (e.g. those who had cordectomy, who has severe dysarthria...)
+- People who needs more direct and straightforward communication methods due to cognitive disabilities (e.g. those with autism spectrum disorders, aphasia...)
 
 ## Competitive Landscape
 
