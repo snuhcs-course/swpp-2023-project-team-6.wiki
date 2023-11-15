@@ -17,6 +17,15 @@ People with language disorders/impairments
 - People who are physically unable to produce sounds (e.g. those who had cordectomy, who has severe dysarthria...)
 - People who needs more direct and straightforward communication methods due to cognitive disabilities (e.g. those with autism spectrum disorders, aphasia...)
 
+## About AAC
+
+[AAC Background Research](https://docs.google.com/document/d/1rxnnyCn6blnvt_CtXlO93BteAp9aqpoWJJy9bbIBz_k/edit) includes the following contents
+- Definition of AAC
+- Types of language disorders and target users of AAC apps
+- Preceding research on words that are used in AAC
+- Target users, specific features, design, app store reviews, etc. of existing AAC apps
+
+
 ## Competitive Landscape
 
 There are already multiple mobile apps that feature AAC, but apps that support Korean are rare. Plus, although some AAC apps provide next word prediction, they don't utilize personal preference to feed into the prediction algorithm.
