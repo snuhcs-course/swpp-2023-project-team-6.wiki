@@ -298,13 +298,9 @@ Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3
 
 > ```javascript
 > {
->   "user": {
 >     "id": int,
 >     "email": "string",
->     "nickname": "string",
->     "updated_at": timestamp
->     ... // more fields to be added later
->   }
+>     "nickname": "string"
 > }
 > ```
 
