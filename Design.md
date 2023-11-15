@@ -7,6 +7,7 @@
 > | 1.2     | 2023-10-20 | edit API                            |
 > | 1.3     | 2023-11-05 | edit system design and testing plan |
 > | 1.4     | 2023-11-12 | update user stories and user acceptance criteria |
+> | 1.5     | 2023-11-15 | update backend-diagram and DB schema | 
 
 ## System Design
 
@@ -20,11 +21,15 @@
 
 ### Class Diagrams and Data Models
 
+Frontend Class Diagram<br>
 ![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/52960bac-4365-4597-8a97-e073171480b3)
 
-![backend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/488afa5c-300b-47a7-908c-8f9cba37b378)
+Backend Class Diagram<br>
+![backend class diagram - iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/98427a3a-c61d-49ec-9957-1501a3662b4c)
 
-![data_models](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/6fa84996-1d29-4bdc-a2e2-5bc38e1e062f)
+Database Schema<br>
+<img width="1000" alt="스크린샷 2023-11-15 오후 6 05 46" src="https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/520566e5-16b3-4035-a049-6b9d39b226c5">
+
 
 ## Implementation Details
 
