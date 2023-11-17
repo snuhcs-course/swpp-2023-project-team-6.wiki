@@ -417,7 +417,7 @@ Template adopted from: https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3
 ##### Params
 > | name  | Type      | Datatype                                | Description                 |
 > |-------|-----------|-----------------------------------------|-----------------------------|
-> | id    | optional  | int                                     |favorite symbol ids|
+> | id    | optional  | string                                     |favorite symbol ids|
 e.g. /symbol/favorite/backup/?id=18,1,2
 
 ##### Header
@@ -616,7 +616,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 ##### Params
 > | name  | Type      | Datatype                                | Description                 |
 > |-------|-----------|-----------------------------------------|-----------------------------|
-> | id    | optional  | int                                     | custom symbol ids|
+> | id    | optional  | string                                     | custom symbol ids|
 e.g. /symbol/enable/?id=18,1,2
 
 ##### Header
