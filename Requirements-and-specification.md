@@ -5,7 +5,8 @@
 > | 1.0     | 2023-10-08 | initial           |
 > | 1.1     | 2023-10-18 | edit use cases    |
 > | 1.2     | 2023-11-05 | edit user stories |
-> | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria, update customers|
+> | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria, update customers |
+> | 1.4     | 2023-11-19 | add data processing info |
 
 ## Project Abstract
 
@@ -25,6 +26,23 @@ People with language disorders/impairments
 - Preceding research on words that are used in AAC
 - Target users, specific features, design, app store reviews, etc. of existing AAC apps
 
+## Data processing to extract 500 symbols to use
+
+The main datasets used are as follows:<br>
+(1) Approximately 10,000 graphic symbols presented in the study "Development of Korean Ewha-AAC Symbols: Validity of Vocabulary and Graphic Symbols (Park et al., 2016)." These symbols are available [here](http://symbol.ksaac.or.kr/searchsymbols/introduction.jsp).<br>
+(2) A vocabulary list for those who learn Korean, presented by the National Institute of Korean Language. This list is available [here](https://www.korean.go.kr/front/etcData/etcDataView.do?mn_id=46&etc_seq=71).<br>
+(3) AAC core vocabulary of 397 words presented in the study "A Literature Review of AAC Core Vocabulary Lists of Children and Adults (Shin and Park, 2020)."<br>
+
+Since symbols in AAC apps are supposed to be validated for use by professionals in speech therapy and special education, we couldn't create symbols ourselves. Therefore, we decided to select symbols from (1) dataset above. Out of the 10,000 symbols, we could use only 500 for non-commercial purposes. To extract 500 symbols to use, we utilized data from (2) and (3) above in the following process:
+
+The data from (2) is categorized into grades A, B, C based on indicators like word frequency.<br>
+We first extracted words from grade A in (2) that have corresponding symbols in (1) and then removed dependent nouns, auxiliary verbs, and words that could not be analyzed as a specific part of speech. Dependent nouns and auxiliary verbs were excluded as they convey relatively little meaning compared to other parts of speech and must be used in combination with other words.
+
+When extracting the intersection of words from (2) and those presented in (1), we used string matching. Accordingly, a problem arose because (1) contained verbs and adjectives in conjugated forms (e.g., 먹어요), while (2) contained them in their base forms (e.g., 먹다), making string matching difficult and resulting in too few verbs and adjectives in the extracted words.
+
+To address this, we additionally used data from (3), which included verbs and adjectives in their base forms. We selected words from (3) that correspond to grade A in (2), removed dependent nouns, auxiliary verbs, and words that could not be analyzed as a specific part of speech, and then used them to supplement verbs and adjectives. Since all of these verbs and adjectives are AAC core words, symbols for their conjugated forms can be found in (1).
+
+After this preprocessing, 464 words were obtained. Basic sentences such as '가져와주세요' (please bring) and '감사합니다' (thank you) were added. The project team reviewed these expressions multiple times, handling homonyms and adding necessary items through manual verification. After this process, the final list of 500 symbols was completed.
 
 ## Competitive Landscape
 
