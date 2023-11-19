@@ -7,7 +7,8 @@
 > | 1.2     | 2023-10-20 | edit API                            |
 > | 1.3     | 2023-11-05 | edit system design and testing plan |
 > | 1.4     | 2023-11-12 | update user stories and user acceptance criteria |
-> | 1.5     | 2023-11-15 | update backend-diagram and DB schema | 
+> | 1.5     | 2023-11-15 | update backend class diagram and DB schema | 
+> | 1.6     | 2023-11-19 | update frontend class diagram | 
 
 ## System Design
 
@@ -22,7 +23,7 @@
 ### Class Diagrams and Data Models
 
 Frontend Class Diagram<br>
-![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/29268973/52960bac-4365-4597-8a97-e073171480b3)
+![Frontend Class Diagram iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/c6b407b4-ff62-4bd5-bac2-6ce6d59360c8)
 
 Backend Class Diagram<br>
 ![backend class diagram - iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/98427a3a-c61d-49ec-9957-1501a3662b4c)
