@@ -728,7 +728,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
 
 ##### Body
-> ```
+> ```javascript
 > {
 >  "weight_table": [
 >    {
