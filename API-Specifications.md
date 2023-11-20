@@ -712,3 +712,87 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
 </details>
+
+***
+### Weight Table
+
+<details>
+ <summary><code>POST</code> <code><b>/weight/backup/</b></code> <code>(backup user's weight table)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+##### Body
+> ```
+> {
+>  "weight_table": [
+>    {
+>      "id": int  // symbol id
+>      "weight": string!!!! not a list!!!
+>    },
+>    {
+>      "id": int
+>      "weight": string
+>    }...
+>  ]
+> }
+> ```
+
+
+##### Status Code
+
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `400`     | `id`                           | missing input value, blank input, no such symbol                      |
+> | `400`     | `not_mine`                     | the requested symbol is created by another user             |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
+
+<details>
+ <summary><code>GET</code> <code><b>/weight/backup/</b></code> <code>(get user's weight table)</code> :lock:</summary>
+
+#### Request
+
+##### Header
+
+> | Key           | Value                | Description                                                           |
+> |---------------|----------------------|-----------------------------------------------------------------------|
+> | Authorization | Bearer {access}      | user's access token (must be sent with the prefix 'Bearer')           |
+
+#### Response
+
+##### Body
+
+> ```javascript
+> {
+>  "weight_table": [
+>    {
+>      "id": int  // symbol id
+>      "weight": string!!!! not a list!!!
+>    },
+>    {
+>      "id": int
+>      "weight": string
+>    }...
+>  ]
+> }
+> ```
+
+##### Status Code
+
+> | Code      | key of Message                 | Description                                                           |
+> |-----------|--------------------------------|-----------------------------------------------------------------------|
+> | `200`     | None                           | OK                                                                    |
+> | `403`     | `detail`                       | no access token was sent in the header                                |
+> | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
+
+</details>
