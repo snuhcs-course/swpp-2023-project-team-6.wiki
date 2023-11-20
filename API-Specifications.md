@@ -698,7 +698,8 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > ```javascript
 > {
 >   "display_mode": int,
->   "default_menu": int
+>   "default_menu": int,
+>   "updated_at" : string(%Y-%m-%d)
 > }
 > ```
 
