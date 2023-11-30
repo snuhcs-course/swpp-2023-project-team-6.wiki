@@ -7,6 +7,7 @@
 > | 1.2     | 2023-11-05 | edit user stories |
 > | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria, update customers |
 > | 1.4     | 2023-11-19 | add data processing info |
+> | 1.5     | 2023-11-30 | add information on initialization of weight table | 
 
 ## Project Abstract
 
@@ -43,6 +44,17 @@ When extracting the intersection of words from (2) and those presented in (1), w
 To address this, we additionally used data from (3), which included verbs and adjectives in their base forms. We selected words from (3) that correspond to grade A in (2), removed dependent nouns, auxiliary verbs, and words that could not be analyzed as a specific part of speech, and then used them to supplement verbs and adjectives. Since all of these verbs and adjectives are AAC core words, symbols for their conjugated forms can be found in (1).
 
 After this preprocessing, 464 words were obtained. Basic sentences such as '가져와주세요' (please bring) and '감사합니다' (thank you) were added. The project team reviewed these expressions multiple times, handling homonyms and adding necessary items through manual verification. After this process, the final list of 500 symbols was completed.
+
+## Initializing default weight table
+
+From the initial 500 words that are stored inside the device, default weight table would be provided to the user for better usability. 
+
+Weight table is based on Korean Word2Vec model. (total of 200 dimensions)
+1. Reduced the w2v model to 500 words that are used in the app.
+2. Extracted vector space from the model.
+3. Added missing words that are not present in the model. (150 words)
+4. Converted the vector space into weight table using cosine similarity. (changed dimension from 500x200 -> 500x500)
+5. Adjust the individual values to integer range by multiplying 100.
 
 ## Competitive Landscape
 
