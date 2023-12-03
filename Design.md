@@ -9,7 +9,7 @@
 > | 1.4     | 2023-11-12 | update user stories and user acceptance criteria |
 > | 1.5     | 2023-11-15 | update backend class diagram and DB schema | 
 > | 1.6     | 2023-11-19 | update frontend class diagram | 
-> | 1.7     | 2023-12-03 | update class diagrams, DB schema, and testing plan |
+> | 1.7     | 2023-12-03 | update class diagrams, DB schema |
 
 ## System Design
 
@@ -43,7 +43,7 @@ SpeechBuddy uses RESTful API for communication between the client and the server
 
 ### Unit Test
 
-We aim to maintain a test coverage of at least 80% for both frontend and backend parts of our project. The framework to be used are:
+We aim to maintain a test coverage of at least 75% for both frontend and backend parts of our project. The framework to be used are:
 
 - Frontend (Android)
   - JUnit4
