@@ -24,7 +24,8 @@
 ### Class Diagrams and Data Models
 
 Frontend Class Diagram<br>
-![frontend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/937dbd4c-700f-470f-b906-e32ab4c07339)
+![frontend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/52f6a284-e623-4604-a004-90477e5d00ce)
+
 
 Backend Class Diagram<br>
 ![backend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/4de1ff8f-f2c3-4ed1-a63b-dbe05e719fb7)
