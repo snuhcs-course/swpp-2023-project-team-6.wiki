@@ -25,6 +25,7 @@
 
 Frontend Class Diagram<br>
 ![Frontend Class Diagram iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/c6b407b4-ff62-4bd5-bac2-6ce6d59360c8)
+![Front Class Diagram iter5]Frontend Class Diagram.drawio.svg
 
 Backend Class Diagram<br>
 ![backend class diagram - iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/98427a3a-c61d-49ec-9957-1501a3662b4c)
