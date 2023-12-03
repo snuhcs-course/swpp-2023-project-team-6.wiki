@@ -9,6 +9,7 @@
 > | 1.4     | 2023-11-12 | update user stories and user acceptance criteria |
 > | 1.5     | 2023-11-15 | update backend class diagram and DB schema | 
 > | 1.6     | 2023-11-19 | update frontend class diagram | 
+> | 1.7     | 2023-12-03 | update class diagrams, DB schema, and testing plan |
 
 ## System Design
 
