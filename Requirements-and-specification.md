@@ -184,4 +184,5 @@ SpeechBuddy supports Korean and features personalized next word prediction by pe
 
 ### Wireframe
 
-![wireframe4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/1d424745-0336-4f95-b1e6-673fe427bc72)
+![wireframe5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/414c9031-08be-4b9f-b9c1-0c10314c3a1b)
+
