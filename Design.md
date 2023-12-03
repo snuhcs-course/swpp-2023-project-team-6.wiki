@@ -24,15 +24,13 @@
 ### Class Diagrams and Data Models
 
 Frontend Class Diagram<br>
-[frontend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/files/13538155/Frontend-Class-Diagram.drawio.pdf)
-
+![frontend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/937dbd4c-700f-470f-b906-e32ab4c07339)
 
 Backend Class Diagram<br>
-![backend class diagram - iter4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/98427a3a-c61d-49ec-9957-1501a3662b4c)
+![backend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/4de1ff8f-f2c3-4ed1-a63b-dbe05e719fb7)
 
 Database Schema<br>
-<img width="1000" alt="스크린샷 2023-11-15 오후 6 05 46" src="https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/520566e5-16b3-4035-a049-6b9d39b226c5">
-
+<img width="1446" alt="Screenshot 2023-12-03 at 3 06 05 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/be5ad0d6-ea8d-4c49-af09-2a9301e325c6">
 
 ## Implementation Details
 
