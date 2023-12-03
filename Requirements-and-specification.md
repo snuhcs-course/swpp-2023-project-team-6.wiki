@@ -8,6 +8,7 @@
 > | 1.3     | 2023-11-12 | supplement user stories & user acceptance criteria, update customers |
 > | 1.4     | 2023-11-19 | add data processing info |
 > | 1.5     | 2023-11-30 | add information on initialization of weight table | 
+> | 1.6     | 2023-12-03 | update modified wireframe |
 
 ## Project Abstract
 
@@ -183,4 +184,4 @@ SpeechBuddy supports Korean and features personalized next word prediction by pe
 
 ### Wireframe
 
-![wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/caf51042-10ce-4ba3-8af5-8df5a357c46d)
+![wireframe4](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/1d424745-0336-4f95-b1e6-673fe427bc72)
