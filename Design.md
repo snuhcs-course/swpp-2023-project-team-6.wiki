@@ -28,7 +28,7 @@ Frontend Class Diagram<br>
 
 
 Backend Class Diagram<br>
-![backend class diagram - iter5](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/4de1ff8f-f2c3-4ed1-a63b-dbe05e719fb7)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/d9178cb3-654f-48f5-a277-906f01e7d536)
 
 Database Schema<br>
 <img width="1446" alt="Screenshot 2023-12-03 at 3 06 05 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/88762432/be5ad0d6-ea8d-4c49-af09-2a9301e325c6">
