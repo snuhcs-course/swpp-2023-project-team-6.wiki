@@ -44,7 +44,8 @@ SpeechBuddy uses RESTful API for communication between the client and the server
 
 ### Unit Test
 
-We aim to maintain a test coverage of at least 75% for both frontend and backend parts of our project. The framework to be used are:
+We aim to maintain a test coverage of at least 75% for both frontend and backend parts of our project, testing functions of major components of the project. eg) LoginViewModelTest : should set invalid email before login click when set email is called with invalid email<br>
+The framework to be used are:
 
 - Frontend (Android)
   - JUnit4
@@ -54,7 +55,12 @@ We aim to maintain a test coverage of at least 75% for both frontend and backend
 
 ### Integration Test
 
-We plan to employ UI testing to our project as a type of integration test. We will use the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
+We plan to employ UI testing to our project as a type of integration test. Integration test will include UI test, covering correct behavior of application that can be tested on each screens.<br>
+We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
+
+### Coverage
+
+
 
 ### User Acceptance Test
 
