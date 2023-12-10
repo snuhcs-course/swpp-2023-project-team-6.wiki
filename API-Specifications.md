@@ -662,7 +662,8 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > ```json
 > {
 >   "display_mode": int,
->   "default_menu": int
+>   "default_menu": int,
+>   "auto_backup": int
 > }
 > ```
 
@@ -675,6 +676,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > | `200`     | None                           | OK                                                                    |
 > | `400`     | `display_mode`                 | missing input value, blank input, invalid mode                        |
 > | `400`     | `default_menu`                 | missing input value, blank input, invalid menu                        |
+> | `400`     | `auto_backup`                 | missing input value, blank input, invalid auto_backup                        |
 > | `403`     | `detail`                       | no access token was sent in the header                                |
 > | `403`     | `detail`, `code` and `messages`| access token expired; user has to refresh to retrieve a new token     |
 
@@ -699,6 +701,7 @@ Since multiple parameters can be passed, "message" field is also a list when `id
 > {
 >   "display_mode": int,
 >   "default_menu": int,
+>   "auto_backup" : int,
 >   "updated_at" : string(%Y-%m-%d)
 > }
 > ```
