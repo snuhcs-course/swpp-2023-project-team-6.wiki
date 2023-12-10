@@ -62,7 +62,7 @@ We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/test
 
 ### Coverage
 
-The displayed coverage is lower than the actual number because androidTests(including integration tests) are not included in the coverage.<br>
+The displayed coverage is lower than the actual number because androidTests(including integration tests) are not included in the coverage.<br><br>
 Example coverage for remote data components
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/272b310e-6dda-4073-98fd-92da3f3f8e2f)
 
