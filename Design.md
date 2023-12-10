@@ -57,10 +57,12 @@ The framework to be used are:
 ### Integration Test
 
 We plan to employ UI testing to our project as a type of integration test. Integration tests include UI test, covering correct behavior of application that can be tested on each screens.<br>
+For example, in LoginScreenTest, we test whether wrong email error message is displayed when invalid email given. <br>
 We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
 
 ### Coverage
 
+The displayed coverage is lower than the actual number because androidTests(including integration tests) are not included in the coverage.<br>
 Example coverage for remote data components
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/272b310e-6dda-4073-98fd-92da3f3f8e2f)
 
