@@ -10,7 +10,7 @@
 > | 1.5     | 2023-11-15 | update backend class diagram and DB schema | 
 > | 1.6     | 2023-11-19 | update frontend class diagram | 
 > | 1.7     | 2023-12-03 | update class diagrams, DB schema |
-> | 1.8     | 2023-12-10 | update class diagrams, DB schema |
+> | 1.8     | 2023-12-10 | update class diagrams, DB schema, testing details |
 
 ## System Design
 
@@ -60,6 +60,10 @@ We plan to employ UI testing to our project as a type of integration test. Integ
 We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
 
 ### Coverage
+
+Example coverage for remote data components
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/272b310e-6dda-4073-98fd-92da3f3f8e2f)
+
 > | Component | Class Coverage   |  Method Coverage   |  Line Coverage   | 
 > | -------   | ---------------- |  ----------------- | ---------------- |
 > | local data models        | 100% | 93% | 94% |
