@@ -44,7 +44,8 @@ SpeechBuddy uses RESTful API for communication between the client and the server
 
 ### Unit Test
 
-We aim to maintain a test coverage of at least 75% for both frontend and backend parts of our project, testing functions of major components of the project. eg) LoginViewModelTest : should set invalid email before login click when set email is called with invalid email<br>
+We aim to maintain a test coverage of at least 75% for both frontend and backend parts of our project, testing functions of major components of the project.<br> 
+For example, in SettingsRepositoryTest, we test whether dark mode is saved when setDarkMode is called with true.<br>
 The framework to be used are:
 
 - Frontend (Android)
@@ -55,12 +56,22 @@ The framework to be used are:
 
 ### Integration Test
 
-We plan to employ UI testing to our project as a type of integration test. Integration test will include UI test, covering correct behavior of application that can be tested on each screens.<br>
+We plan to employ UI testing to our project as a type of integration test. Integration tests include UI test, covering correct behavior of application that can be tested on each screens.<br>
 We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/testing), a set of APIs provided by compose, to test the various interactions and behaviors of our app's UI layer.
 
 ### Coverage
-
-
+> | Component | Class Coverage   |  Method Coverage   |  Line Coverage   | 
+> | -------   | ---------------- |  ----------------- | ---------------- |
+> | local data models        | 100% | 93% | 94% |
+> | remote data models       | 84% | 57% | 61% |
+> | remote data requests     | 87% | 87% | 88% |
+> | domain models            | 100% | 100% | 100% |
+> | domain utils             | 100% | 100% | 100% |
+> | repository               | 52% | 66% | 67% |
+> | service                  | 100% | 100% | 100% |
+> | ui models                | 90% | 90% | 94% |
+> | utils                    | 80% | 84% | 70% |
+> | viewmodel                | 59% | 67% | 66% |
 
 ### User Acceptance Test
 
