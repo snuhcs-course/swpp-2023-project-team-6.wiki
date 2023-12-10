@@ -11,6 +11,7 @@
 > | 1.6     | 2023-11-19 | update frontend class diagram | 
 > | 1.7     | 2023-12-03 | update class diagrams, DB schema |
 > | 1.8     | 2023-12-10 | update class diagrams, DB schema, testing details |
+> |1.9|      2023-12-10  | update backend test coverage |
 
 ## System Design
 
@@ -62,7 +63,18 @@ We used the [ComposeTestRule](https://developer.android.com/jetpack/compose/test
 
 ### Coverage
 
-The displayed coverage is lower than the actual number because androidTests(including integration tests) are not included in the coverage.<br><br>
+Backend coverage: 87%
+  
+
+<img width="575" alt="스크린샷 2023-12-10 오후 10 26 11" src="https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/65206075/f5c72650-78fb-44d0-84e0-44d70a824672">
+  
+
+
+Frontend coverage:
+  
+  
+
+The displayed coverage below is lower than the actual number because androidTests(including integration tests) are not included in the coverage.<br><br>
 Example coverage for remote data components
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-6/assets/90770637/272b310e-6dda-4073-98fd-92da3f3f8e2f)
 
